@@ -1,0 +1,231 @@
+{
+ "nome": "Emanuel Santana",
+ "nomeCompleto": "Emanuel José Neri Santana de Lima",
+ "local": "Rolim de Moura, Rondônia",
+ "titulo": "Transformo imagens de satélite em mapas que qualquer pessoa pode abrir",
+ "intro": "Trabalho com sensoriamento remoto, geoprocessamento e dados ambientais em Rondônia. Concluí a graduação em Engenharia Florestal na UNIR em 2026.",
+ "situacao": "Colação de grau e diploma em tramitação. Ainda sem registro no CREA.",
+ "links": {
+  "Lattes": "http://lattes.cnpq.br/7449308433477418",
+  "LinkedIn": "https://www.linkedin.com/in/emanuelnsantana",
+  "ORCID": "https://orcid.org/0009-0004-4390-1674",
+  "GitHub": "https://github.com/emanuelssantana/portfolio-agrarias-emanuel",
+  "E-mail": "mailto:emanuelnerilima@gmail.com"
+ },
+ "ferramentas": [
+  "Google Earth Engine",
+  "QGIS",
+  "Python",
+  "Google Colab",
+  "Sentinel-1",
+  "Sentinel-2",
+  "Landsat 8/9",
+  "Dynamic World",
+  "CHIRPS",
+  "BigQuery",
+  "JavaScript",
+  "WordPress",
+  "SketchUp"
+ ],
+ "atuacao": [
+  {
+   "id": "satelite",
+   "nome": "Sensoriamento remoto",
+   "texto": "Séries de satélite, chuva e nível do rio reunidas para mostrar o que mudou em cada ano.",
+   "grafico": true
+  },
+  {
+   "id": "ficha",
+   "nome": "Ferramentas de campo",
+   "texto": "Ficha digital que funciona no celular sem internet e guarda coordenadas e fotos.",
+   "img": "ficha",
+   "alt": "Ficha de vistoria presa em uma prancheta"
+  },
+  {
+   "id": "mapas",
+   "nome": "Geoprocessamento",
+   "texto": "Conferência de perímetros, pontos cadastrais e imagens no QGIS.",
+   "icone": "layers"
+  },
+  {
+   "id": "sementes",
+   "nome": "Manejo florestal e viveiro",
+   "texto": "Registro de manejo em campo no estágio e apoio a sementes nativas e viveiro.",
+   "img": "arvore",
+   "alt": "Plaqueta com o número 1276 presa ao tronco de uma árvore"
+  },
+  {
+   "id": "modelos",
+   "nome": "Aprendizado de máquina",
+   "texto": "Classificação de areia, água e vegetação com SVM, Random Forest e ExtraTrees.",
+   "icone": "satellite"
+  },
+  {
+   "id": "registro",
+   "nome": "Fotografia e vídeo de campo",
+   "texto": "Registro de expedições e vídeos que explicam projetos florestais.",
+   "img": "rio",
+   "alt": "Margem de rio com vegetação densa refletida na água"
+  }
+ ],
+ "projetos": [
+  {
+   "nome": "Guaporé GeoAI Hub",
+   "ano": "2026",
+   "texto": "Mapa interativo das praias do rio Guaporé, com séries por ano e cenários até 2030.",
+   "img": "proj-guapore",
+   "url": "https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/observado-2022-2026.html",
+   "acao": "Abrir o mapa"
+  },
+  {
+   "nome": "Ficha digital de vistoria",
+   "ano": "2026",
+   "texto": "Protótipo do estágio na SEDAM, com 37 perguntas para outorga de água. Não foi adotado oficialmente.",
+   "img": "ficha"
+  },
+  {
+   "nome": "Trilha RESEBA",
+   "ano": "2026",
+   "texto": "Jogo web sobre análise de sementes florestais, para uso em sala de aula.",
+   "img": "proj-trilha",
+   "url": "https://agenciacriativoprime.com.br/portfolio/jogos/trilha-ecologica/",
+   "acao": "Jogar"
+  },
+  {
+   "nome": "Microbacia do rio Lagarto",
+   "ano": "2024",
+   "texto": "Artigo em coautoria sobre relevo e drenagem, na Revista Brasileira de Ciências da Amazônia.",
+   "img": "proj-artigo",
+   "url": "https://periodicos.unir.br/index.php/rolimdemoura/article/download/7399/1390/29124",
+   "acao": "Ler o artigo"
+  },
+  {
+   "nome": "Viveiro Amor Verde",
+   "ano": "UNIR",
+   "texto": "Projeto de viveiro florestal modelado em 3D no SketchUp.",
+   "img": "proj-viveiro",
+   "url": "https://www.youtube.com/watch?v=q7EDrSjf_z0",
+   "acao": "Ver o vídeo"
+  },
+  {
+   "nome": "Praça dos Imigrantes",
+   "ano": "UNIR",
+   "texto": "Proposta de paisagismo e revitalização para Rolim de Moura, com levantamento e modelo 3D.",
+   "img": "proj-praca",
+   "url": "https://www.youtube.com/watch?v=LITwlj-lcrA",
+   "acao": "Ver o vídeo"
+  }
+ ],
+ "percurso": [
+  {
+   "quando": "2024",
+   "nome": "Primeiro artigo científico",
+   "texto": "Coautoria sobre a microbacia do rio Lagarto."
+  },
+  {
+   "quando": "Abr. e maio de 2025",
+   "nome": "SENAR",
+   "texto": "Formação Metodológica para Instrutores: quatro cursos, 20 horas."
+  },
+  {
+   "quando": "Desde set. de 2025",
+   "nome": "Ecoporé/RESEBA",
+   "texto": "Atividade voluntária com sementes nativas, viveiro e cartilha, com expedição à Terra Indígena Sete de Setembro."
+  },
+  {
+   "quando": "Set. a dez. de 2026",
+   "nome": "Estágio na SEDAM/RO",
+   "texto": "320 horas em Alta Floresta d’Oeste, com vistorias, licenciamento e conferência no QGIS."
+  },
+  {
+   "quando": "Dezembro de 2026",
+   "nome": "TCC aprovado e publicado",
+   "texto": "Dinâmica dos bancos de areia do rio Guaporé, no repositório da UNIR."
+  }
+ ],
+ "tcc": {
+  "titulo": "O rio Guaporé visto do espaço",
+  "texto": "O TCC relaciona o tamanho das praias ao nível do rio e ao clima e desenha cenários para 2027 a 2030.",
+  "riunir": "https://ri.unir.br/handle/123456789/7525",
+  "mapa": "https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/observado-2022-2026.html",
+  "cenarios": "https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/projecao-2027-2030.html",
+  "numeros": [
+   [
+    "1.234",
+    "praias inventariadas, de 2018 a 2026"
+   ],
+   [
+    "1.436,87 km",
+    "de rio analisados"
+   ],
+   [
+    "95,22%",
+    "de acurácia na classificação retrospectiva"
+   ],
+   [
+    "69,58%",
+    "de IoU para areia, a medida mais exigente"
+   ]
+  ],
+  "limite": "No teste de previsão de área, o modelo errou um pouco mais do que repetir o valor do ano anterior. Por isso, os cenários servem para planejar, não para prever um número exato."
+ },
+ "habilidades": {
+  "Satélite e clima": [
+   "Google Earth Engine",
+   "Sentinel-1 e Sentinel-2",
+   "Landsat 8/9",
+   "Dynamic World",
+   "CHIRPS",
+   "Índice ONI (NOAA)",
+   "Cotas da ANA"
+  ],
+  "Mapas e análise": [
+   "QGIS",
+   "Python",
+   "Google Colab",
+   "Random Forest",
+   "ExtraTrees",
+   "SVM",
+   "Gradient Boosting"
+  ],
+  "Web": [
+   "HTML, CSS e JavaScript",
+   "WordPress",
+   "Painéis interativos",
+   "BigQuery para consulta"
+  ],
+  "Campo e floresta": [
+   "Vistoria ambiental",
+   "Sementes nativas",
+   "Viveiro",
+   "Cartilha técnica",
+   "Fotografia de campo"
+  ]
+ },
+ "cursos": [
+  [
+   "Geoprocessamento I e II",
+   "UNIR, 160 horas, nota 10 no segundo"
+  ],
+  [
+   "Sensoriamento Remoto",
+   "UNIR, 60 horas"
+  ],
+  [
+   "Formação Metodológica para Instrutores",
+   "SENAR, 20 horas, 2025"
+  ],
+  [
+   "Excel com Inteligência Artificial",
+   "Santander/DIO, 26 horas, 2025"
+  ],
+  [
+   "Gestão de Projetos e Métodos Agile",
+   "Santander, 8 horas, 2025"
+  ],
+  [
+   "Inteligência Artificial e Produtividade",
+   "Google/Santander, 4 horas, 2024"
+  ]
+ ]
+}

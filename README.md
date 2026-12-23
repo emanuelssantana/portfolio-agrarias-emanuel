@@ -1,0 +1,26 @@
+# Portfólio de Emanuel Santana
+
+Site de portfólio e currículo em sensoriamento remoto, geoprocessamento e floresta, em Rondônia. A capa desenha o rio Guaporé com as 1.234 praias inventariadas no [TCC](https://ri.unir.br/handle/123456789/7525), ano a ano.
+
+- **Demonstração:** https://huggingface.co/spaces/emanuelssantana/portfolio-agrarias-emanuel
+- **Endereço oficial, em WordPress:** https://agenciacriativoprime.com.br/emanuel-santana/ (em publicação)
+
+## Como funciona
+| Arquivo | Uso |
+|---|---|
+| `curriculo.json` | Todo o conteúdo. Edite aqui |
+| `gerar.py` | Gera `site/index.html` |
+| `gerar_curriculo.py <pasta>` | Gera o currículo em PDF e Word |
+| `empacotar.py` | Monta o plugin do WordPress |
+| `site/` | Site estático pronto, sem banco e sem cookies |
+| `wordpress/` | Plugin que cria a página `/emanuel-santana/` |
+
+Requisitos: Python 3 com `pillow`, `pymupdf` e `python-docx`, e Google Chrome para o PDF.
+
+## WordPress
+Envie `wordpress/portfolio-agrarias-emanuel.zip` em Plugins > Adicionar > Enviar plugin. Desativar o plugin volta a página para rascunho.
+
+## Dados e licenças
+Os dados das praias vêm do painel público do TCC e não trazem localização de ninhos. As licenças de terceiros estão em `LICENCAS.md`. Textos e fotos são de Emanuel Santana.
+
+O código foi desenvolvido com assistentes de IA.
