@@ -2,8 +2,8 @@
  "nome": "Emanuel Santana",
  "nomeCompleto": "Emanuel José Neri Santana de Lima",
  "local": "Rolim de Moura, Rondônia",
- "titulo": "Transformo imagens de satélite em mapas que qualquer pessoa pode abrir",
- "intro": "Trabalho com sensoriamento remoto, geoprocessamento e dados ambientais em Rondônia. Concluí a graduação em Engenharia Florestal na UNIR em 2026.",
+ "titulo": "Engenharia florestal com satélite, mapas e dados",
+ "intro": "Vou a campo, organizo os dados e transformo tudo em mapas e ferramentas fáceis de abrir. Concluí a graduação em Engenharia Florestal na UNIR em 2026.",
  "situacao": "Colação de grau e diploma em tramitação. Ainda sem registro no CREA.",
  "links": {
   "Lattes": "http://lattes.cnpq.br/7449308433477418",
@@ -135,7 +135,7 @@
   {
    "quando": "Set. a dez. de 2026",
    "nome": "Estágio na SEDAM/RO",
-   "texto": "320 horas em Alta Floresta d’Oeste, com vistorias, licenciamento e conferência no QGIS."
+   "texto": "320 horas em Alta Floresta d’Oeste: vistorias, licenciamento, inventário em campo e saída ao rio Guaporé."
   },
   {
    "quando": "Dezembro de 2026",
@@ -227,5 +227,60 @@
    "Inteligência Artificial e Produtividade",
    "Google/Santander, 4 horas, 2024"
   ]
- ]
+ ],
+ "campo": {
+  "foto": "Emanuel fotografa a margem do rio, de colete salva-vidas, dentro de um barco",
+  "legenda": "Registro fotográfico no rio Guaporé, em Porto Rolim, durante o estágio. Outubro de 2026.",
+  "intro": "No estágio na SEDAM em Alta Floresta d’Oeste, participei destas atividades sob supervisão.",
+  "itens": [
+   [
+    "Inventário e manejo florestal",
+    "Anotei número, CAP, altura e coordenadas e fotografei as árvores em uma vistoria de plano de manejo."
+   ],
+   [
+    "Outorga e licenciamento",
+    "Acompanhei vistorias em propriedades rurais e cruzei perímetros, pontos cadastrais e imagens no QGIS."
+   ],
+   [
+    "Cubagem e identificação de madeira",
+    "Apoiei a documentação das medições, do método de Smalian e da anatomia da madeira."
+   ],
+   [
+    "Vegetação e solos",
+    "Organizei registros botânicos, mapas e a chave de identificação de um levantamento em unidades de conservação."
+   ],
+   [
+    "Quelônios do Guaporé",
+    "Acompanhei de barco as equipes nas praias de desova e fiz o registro fotográfico."
+   ]
+  ]
+ },
+ "agrarias": {
+  "Solos": [
+   "Classificação dos solos",
+   "Fertilidade do solo",
+   "Manejo de solos florestais",
+   "Nutrição florestal"
+  ],
+  "Floresta": [
+   "Dendrologia e dendrometria",
+   "Inventário florestal",
+   "Manejo de florestas nativas",
+   "Silvicultura tropical",
+   "Fitossociologia"
+  ],
+  "Produção e restauração": [
+   "Sementes e viveiros",
+   "Sistemas agroflorestais",
+   "Recuperação de áreas degradadas",
+   "Extensão rural"
+  ],
+  "Água e território": [
+   "Hidrologia",
+   "Manejo de bacias hidrográficas",
+   "Topografia I e II",
+   "Legislação florestal",
+   "Avaliação e perícias florestais"
+  ]
+ }
 }

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Portfólio Agrárias - Emanuel Santana
  * Description: Cria a página /emanuel-santana/ com o portfólio e o currículo. Não altera tema nem outras páginas. Para tirar do ar, desative o plugin.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Requires PHP: 7.4
  * Author: Emanuel Santana
  */

@@ -6,37 +6,37 @@ from docx.oxml import OxmlElement
 sys.stdout.reconfigure(encoding='utf-8')
 OUT=pathlib.Path(sys.argv[1]); OUT.mkdir(parents=True,exist_ok=True)
 NOME='Emanuel José Neri Santana de Lima'
-SUB='Dados geoespaciais, sensoriamento remoto e ferramentas web com IA'
+SUB='Engenharia florestal, geotecnologias e dados ambientais'
 SITE='https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/observado-2022-2026.html'
 CEN='https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/projecao-2027-2030.html'
 RI='https://ri.unir.br/handle/123456789/7525'
 ART='https://periodicos.unir.br/index.php/rolimdemoura/article/download/7399/1390/29124'
-CONT='Rolim de Moura (RO) | [emanuelnerilima@gmail.com](mailto:emanuelnerilima@gmail.com) | [Lattes](http://lattes.cnpq.br/7449308433477418) | [LinkedIn](https://www.linkedin.com/in/emanuelnsantana) | [ORCID 0009-0004-4390-1674](https://orcid.org/0009-0004-4390-1674)'
+CONT='Rolim de Moura (RO) | [Portfólio](https://agenciacriativoprime.com.br/emanuel-santana/) | [emanuelnerilima@gmail.com](mailto:emanuelnerilima@gmail.com) | [Lattes](http://lattes.cnpq.br/7449308433477418) | [LinkedIn](https://www.linkedin.com/in/emanuelnsantana) | [ORCID 0009-0004-4390-1674](https://orcid.org/0009-0004-4390-1674)'
 B=[
 ('h','Perfil'),
-('p','Integro dados de satélite, clima e território em análises, mapas e painéis web. Concluí a graduação em Engenharia Florestal na UNIR em 2026; a colação de grau e o diploma estão em tramitação. Tenho interesse em projetos, consultoria e pesquisa em ciências agrárias e ambientais.'),
+('p','Uno trabalho de campo, sensoriamento remoto e programação para produzir mapas, painéis e ferramentas de coleta. Concluí a graduação em Engenharia Florestal na UNIR em 2026; a colação de grau e o diploma estão em tramitação. Tenho interesse em projetos, consultoria e pesquisa em ciências agrárias e ambientais.'),
 ('h','Experiência'),
+('t','Estágio na SEDAM/RO, Alta Floresta d’Oeste (set. a dez. 2026, 320 horas, sob supervisão)'),
+('b','Manejo florestal: registrei número, CAP, altura e coordenadas de árvores em vistoria de plano de manejo.'),
+('b','Outorga e licenciamento: acompanhei vistorias e cruzei perímetros, pontos cadastrais e imagens no QGIS.'),
+('b','Madeira e vegetação: apoiei a documentação de cubagem (Smalian) e de anatomia da madeira e organizei registros botânicos, mapas e chave de identificação de unidades de conservação.'),
+('b','Fauna: acompanhei equipes nas praias de desova de quelônios do rio Guaporé e fiz o registro fotográfico.'),
+('b','Criei o protótipo de uma ficha digital de outorga, com 37 perguntas, que funciona sem internet e registra coordenadas e fotos. O órgão não a adotou oficialmente.'),
 ('t','Guaporé GeoAI Hub: do satélite ao painel (TCC, 2026)'),
 ('b','Reuni Sentinel-1, Sentinel-2, Landsat 8/9, Dynamic World, chuva CHIRPS, índices climáticos da NOAA e cotas da ANA no Google Earth Engine e em Python.'),
 ('b','Comparei SVM, Random Forest e ExtraTrees na classificação de areia, água e vegetação. A classificação retrospectiva teve 95,22% de acurácia e 69,58% de IoU para areia.'),
 ('b','Inventariei 1.234 praias em 1.436,87 km de rio e publiquei o [mapa interativo de 2022 a 2026]('+SITE+') e os [cenários para 2027–2030]('+CEN+').'),
-('t','Estágio na SEDAM/RO, Alta Floresta d’Oeste (set. a dez. 2026, 320 horas)'),
-('b','Criei o protótipo de uma ficha digital de campo que funciona sem internet, registra coordenadas e fotos e exporta os dados. O órgão não a adotou oficialmente.'),
-('b','Conferi perímetros, pontos cadastrais e imagens no QGIS e acompanhei vistorias e rotinas de licenciamento, sob supervisão.'),
-('t','Aplicações web e automação (2026)'),
-('b','Rakabia: plataforma de CRM com painéis e automações.'),
-('b','Trilha RESEBA: [jogo web](https://agenciacriativoprime.com.br/portfolio/jogos/trilha-ecologica/) sobre análise de sementes florestais, para uso em sala de aula.'),
 ('t','Ecoporé/RESEBA, atividade voluntária (início em set. 2025)'),
 ('b','Apoiei atividades com sementes nativas, viveiro e cartilha técnica, com expedição à Terra Indígena Sete de Setembro, do povo Paiter Suruí.'),
+('b','Criei a Trilha RESEBA, [jogo web](https://agenciacriativoprime.com.br/portfolio/jogos/trilha-ecologica/) sobre análise de sementes florestais, para uso em sala de aula.'),
 ('h','Publicações'),
 ('b','LIMA, E. J. N. S. Modelagem da dinâmica espaço-temporal de bancos de areia no rio Guaporé (Amazônia Sul-Ocidental). TCC, UNIR, 2026. [ri.unir.br/handle/123456789/7525]('+RI+').'),
 ('b','Coautor de “Hidrogeomorfometria da microbacia do rio Lagarto, Amazônia Ocidental, Brasil”. Revista Brasileira de Ciências da Amazônia, v. 13, n. 1, 2024. [Artigo]('+ART+').'),
 ('h','Formação e cursos'),
-('b','Engenharia Florestal, Universidade Federal de Rondônia (UNIR), campus Rolim de Moura. Curso concluído em 2026, colação de grau e diploma em tramitação. Inclui Geoprocessamento I e II (160 horas, nota 10 no segundo) e Sensoriamento Remoto (60 horas).'),
-('b','Formação Metodológica do SENAR para Instrutores: quatro cursos, 20 horas (2025).'),
-('b','Excel com Inteligência Artificial, Santander/DIO: 26 horas (2025).'),
-('b','Inteligência Artificial e Produtividade, Google/Santander: 4 horas (2024).'),
-('b','Gestão de Projetos e Fundamentos de Métodos Agile, Santander: 8 horas (2025).'),
+('b','Engenharia Florestal, Universidade Federal de Rondônia (UNIR), campus Rolim de Moura. Curso concluído em 2026, colação de grau e diploma em tramitação.'),
+('b','Geotecnologias: Geoprocessamento I e II (160 horas, nota 10 no segundo), Sensoriamento Remoto (60 horas) e Topografia I e II (120 horas).'),
+('b','Ciências agrárias: fertilidade e manejo de solos, sementes e viveiros, sistemas agroflorestais, dendrometria, inventário, manejo de florestas nativas, bacias hidrográficas, recuperação de áreas degradadas e legislação florestal.'),
+('b','Cursos: Formação Metodológica do SENAR para Instrutores (20 horas, 2025), Excel com Inteligência Artificial, Santander/DIO (26 horas, 2025), Gestão de Projetos e Métodos Agile, Santander (8 horas, 2025) e Inteligência Artificial e Produtividade, Google/Santander (4 horas, 2024).'),
 ('h','Ferramentas'),
 ('p','Google Earth Engine, Python, Google Colab, QGIS, BigQuery (consulta de tabelas), HTML, CSS, JavaScript e WordPress. Uso assistentes de código com IA e reviso o resultado; esse uso está declarado no TCC.'),
 ('h','Registro profissional'),
