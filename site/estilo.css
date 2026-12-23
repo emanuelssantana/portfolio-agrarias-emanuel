@@ -132,6 +132,7 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .pae .pn{display:grid;grid-template-columns:8fr 5fr;gap:clamp(20px,3vw,44px);align-items:center}
 .pae .pc1{border-radius:22px;overflow:hidden;background:#f5f0e8}
 .pae .pc1 canvas{display:block;width:100%;aspect-ratio:3/2}
+.pae .lp{margin-top:14px}
 .pae .pt1{display:flex;gap:8px;margin-bottom:18px}
 .pae .pn h4{font:600 26px/1.15 Montserrat,sans-serif;margin:0 0 14px}
 .pae .pn dl{display:grid;gap:12px}
