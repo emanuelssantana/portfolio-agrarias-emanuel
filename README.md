@@ -18,7 +18,7 @@ Site de portfólio e currículo em sensoriamento remoto, geoprocessamento e flor
 Requisitos: Python 3 com `pillow`, `pymupdf` e `python-docx`, e Google Chrome para o PDF.
 
 ## WordPress
-Envie `wordpress/portfolio-agrarias-emanuel.zip` em Plugins > Adicionar > Enviar plugin. Desativar o plugin volta a página para rascunho.
+Envie `wordpress/portfolio-agrarias-emanuel.zip` em Plugins > Adicionar > Enviar plugin. Desativar o plugin volta a página para rascunho. Depois de atualizar, limpe o cache só da página 460 em LiteSpeed Cache > Caixa de ferramentas > Limpar por > ID do post.
 
 ## Dados e licenças
 Os dados das praias vêm do painel público do TCC e não trazem localização de ninhos. As licenças de terceiros estão em `LICENCAS.md`. Textos e fotos são de Emanuel Santana.
