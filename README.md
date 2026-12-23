@@ -3,7 +3,7 @@
 Site de portfólio e currículo em sensoriamento remoto, geoprocessamento e floresta, em Rondônia. A capa desenha o rio Guaporé com as 1.234 praias inventariadas no [TCC](https://ri.unir.br/handle/123456789/7525), ano a ano.
 
 - **Demonstração:** https://huggingface.co/spaces/emanuelssantana/portfolio-agrarias-emanuel
-- **Endereço oficial, em WordPress:** https://agenciacriativoprime.com.br/emanuel-santana/ (no ar desde 23/12/2026)
+- **Endereço oficial, em WordPress:** https://agenciacriativoprime.com.br/portfolios/engenheiroflorestalemanueljosenerisantana/ (no ar desde 23/12/2026)
 
 ## Como funciona
 | Arquivo | Uso |
@@ -13,7 +13,7 @@ Site de portfólio e currículo em sensoriamento remoto, geoprocessamento e flor
 | `gerar_curriculo.py <pasta>` | Gera o currículo em PDF e Word |
 | `empacotar.py` | Monta o plugin do WordPress |
 | `site/` | Site estático pronto, sem banco e sem cookies |
-| `wordpress/` | Plugin que cria a página `/emanuel-santana/` |
+| `wordpress/` | Plugin que cria a página do portfólio, com o cabeçalho e o rodapé do site da agência |
 
 Requisitos: Python 3 com `pillow`, `pymupdf` e `python-docx`, e Google Chrome para o PDF.
 
@@ -24,3 +24,9 @@ Envie `wordpress/portfolio-agrarias-emanuel.zip` em Plugins > Adicionar > Enviar
 Os dados das praias vêm do painel público do TCC e não trazem localização de ninhos. As licenças de terceiros estão em `LICENCAS.md`. Textos e fotos são de Emanuel Santana.
 
 O código foi desenvolvido com assistentes de IA.
+
+## Estilo
+Edite `estilo.src.css`. O `gerar.py` cria `site/estilo.css` com tudo restrito a `.pae`, para não afetar o cabeçalho da agência.
+
+## Fotos
+`preparar_retratos.py` e `preparar_paisagens.py` recortam, reduzem e removem todos os metadados, inclusive GPS.

@@ -12,42 +12,83 @@ bar=lambda: '<ol class="barras">'+''.join(f'<li style="--v:{a/mx:.3f}"><b>{br(a)
 def bento(a):
     m=img(a['img'],a['alt']) if 'img' in a else bar() if a.get('grafico') else ic(a['icone'])
     return f'<article class="tile t-{a["id"]}" data-q><div class="tx"><h3>{e(a["nome"])}</h3><p>{e(a["texto"])}</p></div><div class="md">{m}</div></article>'
+URL='https://agenciacriativoprime.com.br/portfolios/engenheiroflorestalemanueljosenerisantana/'
+COR=dict(googleearthengine='4285F4',qgis='589632',python='3776AB',scikitlearn='F7931E',googlecolab='E37400',googlebigquery='4285F4',nasa='0B3D91',javascript='B59E00',html5='E34F26',wordpress='21759B',sketchup='005F9E',adobelightroom='0B6FB8',adobephotoshop='0B6FB8')
+def lg(n):
+    if n[0]=='*': return ic(n[1:]).replace('class="ic"','class="ic lg"')
+    v=re.search(r'<path[^>]*/>',pathlib.Path(f'logos/{n}.svg').read_text(encoding='utf-8'))[0]
+    return f'<svg class="lg" viewBox="0 0 24 24" aria-hidden="true" fill="#{COR[n]}">{v}</svg>'
+def link(t,u,c='bt'): return f'<a class="{c}" href="{e(u)}" {"" if u[0]=="#" or u.startswith("mailto") else ext}>{e(t)}</a>'
 def proj(p):
-    a=f'<a href="{p["url"]}" {ext}>{e(p["acao"])}<span class="sr"> de {e(p["nome"])}</span></a>' if 'url' in p else '<span class="semlink">Sem demonstração pública</span>'
-    return f'<li data-q><div class="pt"><h3>{e(p["nome"])}</h3><span class="ano">{e(p["ano"])}</span></div><p>{e(p["texto"])}</p>{a}<div class="pi">{img(p["img"],"")}</div></li>'
-pts=' '.join(f'{x},{y}' for x,y in D['ro'])
-rio=''.join(f'<circle cx="{p[0]}" cy="{p[1]}" r="1.6"/>' for p in D['praias'][::4])
-ROT={'Rolim de Moura':(14,-10,'start'),'Alta Floresta d’Oeste':(-14,22,'end'),'Terra Indígena Sete de Setembro':(-14,-12,'end'),'Rio Guaporé':(-6,60,'middle')}
-pin=''.join(f'<g transform="translate({x} {y})"><circle r="8"/><text x="{ROT[n][0]}" y="{ROT[n][1]}" text-anchor="{ROT[n][2]}">{e(n)}</text></g>' for n,x,y in D['pinos'])
+    b=''.join(link(t,u,'bt' if k==0 else 'bt2') for k,(t,u) in enumerate(p['botoes']))
+    return f'<li data-q><div class="pi">{img(p["img"],"")}</div><div class="pb"><h3>{e(p["nome"])}</h3><span class="ano">{e(p["ano"])}</span><dl><div><dt>Problema</dt><dd>{e(p["problema"])}</dd></div><div><dt>O que fiz</dt><dd>{e(p["fiz"])}</dd></div><div><dt>Resultado</dt><dd>{e(p["resultado"])}</dd></div></dl><div class="lgs">{"".join(map(lg,p["logos"]))}</div><p class="bts">{b}</p></div></li>'
+def passo(p):
+    l=p['logo'];m='<b class="un">UNIR</b>' if l=='UNIR' else img(l,'') if l.startswith('i-') else lg(l)
+    return f'<li data-q><div class="pl{" es" if l=="UNIR" or l.startswith("i-") else ""}">{m}</div><div><span>{e(p["quando"])}</span><h3>{e(p["nome"])}</h3><p>{e(p["texto"])}</p>{link(*p["botao"],"bt2") if "botao" in p else ""}</div></li>'
+# mapa em perspectiva: eixo vertical achatado, com espessura
+K3=.52;t3=lambda x,y:(round(x,1),round(y*K3+190,1))
+topo3=' '.join('%s,%s'%t3(x,y) for x,y in D['ro'])
+rio3=''.join('<circle cx="%s" cy="%s" r="1.7"/>'%t3(p[0],p[1]) for p in D['praias'][::3])
+PIN={'Rolim de Moura':('retrato',10,-262,'Rolim de Moura'),'Alta Floresta d’Oeste':('ficha',-135,-205,'Alta Floresta d’Oeste'),'Terra Indígena Sete de Setembro':('i-reseba',95,-175,'TI Sete de Setembro'),'Rio Guaporé':('campo',-70,-150,'Rio Guaporé')}
+def alfinete(k,n,x,y):
+    f,dx,dy,rot=PIN[n];R=30 if f[:2]=='i-' else 44;a,b=t3(x,y);X,Y=a+dx,b+dy;im=f'<image href="img/{f}.webp" x="{X-R}" y="{Y-R}" width="{2*R}" height="{2*R}" preserveAspectRatio="xMidYMid {"meet" if f[:2]=="i-" else "slice"}" clip-path="url(#c{k})"/>'
+    return f'<g class="al" style="--k:{k}"><line x1="{a}" y1="{b}" x2="{X}" y2="{Y+44}"/><ellipse cx="{a}" cy="{b}" rx="9" ry="5"/><clipPath id="c{k}"><circle cx="{X}" cy="{Y}" r="44"/></clipPath><circle class="fd" cx="{X}" cy="{Y}" r="44"/>{im}<circle class="ar" cx="{X}" cy="{Y}" r="44"/><text x="{X}" y="{Y+72 if n[:5]=="Terra" else Y-56}" text-anchor="middle">{e(rot)}</text></g>'
+mapa3='<svg viewBox="-40 55 900 600" role="img" aria-label="Mapa de Rondônia em perspectiva com Rolim de Moura, Alta Floresta d’Oeste, Terra Indígena Sete de Setembro e o rio Guaporé"><polygon class="s2" points="'+topo3+'" transform="translate(0 26)"/><polygon class="s1" points="'+topo3+'"/><g class="r">'+rio3+'</g>'+''.join(alfinete(k,*q) for k,q in enumerate(D['pinos']))+'</svg>'
+# grafico do corredor: medido ate 2026, cenario depois
+def corredor():
+    M=12415;o=''.join(f'<li class="me" style="--v:{v/M:.4f}"><b>{br(v)}</b><i></i><span>{y}</span></li>' for y,v in D['medido'])
+    c=''.join(f'<li class="ce" style="--v:{v/M:.4f};--a:{a/M:.4f};--z:{z/M:.4f}"><b>{br(v)}</b><i></i><u></u><span>{2027+k}</span></li>' for k,(v,a,z) in enumerate(D['cenarios']['Neutro']))
+    return f'<div class="cor"><div class="cg"><p class="cl me">Medido até outubro de 2026</p><p class="cl ce">Cenário depois de 2026</p><ol class="cb">{o}{c}</ol></div><div class="cs" role="group" aria-label="Cenário">'+''.join(f'<button type="button" aria-pressed="{"true" if k==0 else "false"}">{e(n)}</button>' for k,n in enumerate(D['cenarios']))+'</div><p class="fonte">Hectares de areia somados nos oito setores do rio. É outra escala, diferente da soma praia a praia mostrada em “O que eu faço”. 2024 pode ter sobreposição entre setores. O traço vertical mostra a faixa de P10 a P90. Fonte: TCC, tabelas 10 e 18.</p></div>'
+seta=lambda c='':f'<span class="st {c}" aria-hidden="true"></span>'
+def no(n,t,x,l): return f'<div class="no"><div class="lgs">{"".join(map(lg,l))}</div><h4>{e(t)}</h4><p>{e(x)}</p></div>'
+metodo='<div class="mt"><div class="cj">'+no(1,'Satélites','Sentinel-1 e 2, Landsat 8/9 e Dynamic World, de 2017 a 2026.',['googleearthengine','nasa','*satellite'])+no(2,'Rio e clima','Nível do rio, chuva, El Niño e Atlântico.',['*droplets','*waves'])+'</div>'+seta()+no(3,'Praias','1.234 praias com identificação fixa, acompanhadas ano a ano.',['*map-pinned'])+seta()+'<div class="cj">'+no(4,'Modelos','Aprendem com os anos anteriores.',['python','scikitlearn','googlecolab'])+seta('dd')+no(5,'Validação','Teste no ano seguinte e conferência visual de 200 pontos.',['*target'])+'</div>'+seta()+no(6,'Cenários','Quatro cenários, de 2027 a 2030.',['*flask-conical'])+seta()+no(7,'Painel aberto','Mapas e gráficos na web.',['javascript','html5'])+'</div>'
 L=C['links'];T=C['tcc'];K=C['campo'];OG='https://agenciacriativoprime.com.br/wp-content/plugins/portfolio-agrarias-emanuel/site/img/compartilhar.jpg'
 dock=''.join(f'<a href="{u}" {"" if u.startswith("mailto") else ext}>{ic(i)}<span>{n}</span></a>' for n,u,i in(('Lattes',L['Lattes'],'graduation-cap'),('LinkedIn',L['LinkedIn'],'linkedin'),('ORCID',L['ORCID'],'id-card'),('GitHub',L['GitHub'],'github'),('E-mail',L['E-mail'],'mail'),('Currículo','Curriculo_Emanuel_Santana.pdf','file-down')))
 ld={"@context":"https://schema.org","@type":"Person","name":C['nomeCompleto'],"alternateName":C['nome'],"address":{"@type":"PostalAddress","addressLocality":"Rolim de Moura","addressRegion":"RO","addressCountry":"BR"},"alumniOf":"Universidade Federal de Rondônia","knowsAbout":C['ferramentas'],"sameAs":[L[k] for k in('Lattes','LinkedIn','ORCID')]}
-ferr=''.join(f'<li>{e(f)}</li>' for f in C['ferramentas'])
-H=f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="canonical" href="https://agenciacriativoprime.com.br/emanuel-santana/"><title>Emanuel Santana: engenharia florestal com satélite e dados</title><meta name="description" content="{e(C['intro'])}"><meta name="theme-color" content="#04171c">
-<meta property="og:title" content="Emanuel Santana: engenharia florestal com satélite, mapas e dados"><meta property="og:description" content="{e(C['intro'])}"><meta property="og:type" content="profile"><meta property="og:url" content="https://agenciacriativoprime.com.br/emanuel-santana/"><meta property="og:image" content="{OG}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Emanuel Santana em um barco no rio Guaporé"><meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fontes/montserrat.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="estilo.css"><script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script></head><body>
+ferr=''.join(f'<li>{lg(a)}{e(b)}</li>' for a,b in C['faixa'])
+H=f'''<!doctype html><html lang="pt-BR"><head><!--META--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="{URL}"><title>Emanuel Santana: engenharia florestal com satélite e dados</title><meta name="description" content="{e(C['intro'])}"><link rel="icon" href="img/retrato.webp"><meta name="theme-color" content="#04171c">
+<meta property="og:title" content="Emanuel Santana: engenharia florestal com satélite, mapas e dados"><meta property="og:description" content="{e(C['intro'])}"><meta property="og:type" content="profile"><meta property="og:url" content="{URL}"><meta property="og:image" content="{OG}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Emanuel Santana em um barco no rio Guaporé"><meta name="twitter:card" content="summary_large_image">
+<!--/META--><link rel="preload" href="fontes/montserrat.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="estilo.css"><script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script></head><body style="margin:0"><!--PAE--><div class="pae">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<header class="topo"><a class="marca" href="#inicio">Emanuel Santana</a><nav aria-label="Seções"><a href="#atuacao">Atuação</a><a href="#campo">Campo</a><a href="#projetos">Projetos</a><a href="#tcc">TCC</a><a href="#percurso">Percurso</a><a href="#formacao">Formação</a></nav><button class="buscar" type="button" aria-haspopup="dialog">{ic('search')}<span>Buscar</span></button></header>
-<main id="conteudo"><section class="capa" id="inicio"><canvas aria-hidden="true"></canvas>
+<header class="topo"><a class="marca" href="#inicio">Emanuel Santana</a><nav aria-label="Seções"><a href="#atuacao">Atuação</a><a href="#campo">Campo</a><a href="#projetos">Projetos</a><a href="#tcc">TCC</a><a href="#tecnologias">Tecnologias</a><a href="#percurso">Percurso</a><a href="#formacao">Formação</a></nav><button class="buscar" type="button" aria-haspopup="dialog">{ic('search')}<span>Buscar</span></button></header>
+<div id="conteudo"><section class="capa" id="inicio"><canvas aria-hidden="true"></canvas>
 <div class="quem">{img('retrato','Retrato de Emanuel Santana',False)}<p><b>{e(C['nome'])}</b><br>{e(C['local'])}, <time id="hora"></time></p></div>
-<h1>{e(C['titulo'])}</h1><p class="intro">{e(C['intro'])}</p>
+<h1>{e(C['titulo'])}</h1><p class="intro">{e(C['intro'])}</p><p class="bts"><a class="bt" href="#tcc">Assistir à defesa</a>{link("Ler o TCC",T["riunir"],"bt2")}{link("Ler o artigo",C["projetos"][3]["botoes"][0][1],"bt2")}<a class="bt2" href="#projetos">Ver os projetos</a></p>
 <div class="rio"><p id="leitura" aria-live="off">Em 2024, 820 praias somaram 4.738 hectares no rio Guaporé.</p><div class="ctrl"><button id="tocar" type="button" aria-label="Animar os anos">{ic('play')}{ic('pause')}</button><input id="ano" type="range" min="0" max="8" step="1" value="6" aria-label="Ano" aria-valuetext="2024"><output id="anotxt" for="ano">2024</output></div><p class="fonte">Cada ponto é uma praia do inventário do meu TCC. O tamanho acompanha a área em cada ano.</p></div></section>
 <section class="faixa" aria-label="Ferramentas que uso"><div class="corre"><ul>{ferr}</ul><ul aria-hidden="true">{ferr}</ul></div><button type="button" id="parar" aria-pressed="false">Pausar</button></section>
 <section class="papel" id="atuacao"><h2>O que eu faço</h2><div class="bento">{''.join(map(bento,C['atuacao']))}</div></section>
-<section class="papel" id="campo"><h2>No campo</h2><div class="cp"><figure>{img('campo',K['foto'])}<figcaption>{e(K['legenda'])}</figcaption></figure><div><p class="cpi">{e(K['intro'])}</p><ul>{''.join(f'<li data-q><h3>{e(a)}</h3><p>{e(b)}</p></li>' for a,b in K['itens'])}</ul></div></div></section>
+<section class="papel" id="campo"><h2>No campo</h2><div class="cp"><figure class="cr">{img('campo',K['foto'])}{img('barco','Emanuel sorri dentro do barco, de colete salva-vidas')}{img('guapore','Emanuel sentado na proa do barco, no rio Guaporé')}<figcaption>{e(K['legenda'])}</figcaption></figure><div><p class="cpi">{e(K['intro'])}</p><ul>{''.join(f'<li data-q><h3>{e(a)}</h3><p>{e(b)}</p></li>' for a,b in K['itens'])}</ul></div></div>
+<h3 class="cur">Paisagens do Guaporé</h3><p class="fonte">Fotos que fiz em outubro de 2026.</p><div class="ps"><div class="pr">{''.join(f'<figure>{img("p-"+n,t)}<figcaption>{e(t)}</figcaption></figure>' for n,t in C['paisagens'])}</div></div></section>
 <section class="papel" id="projetos"><h2>Projetos</h2><ul class="lista">{''.join(map(proj,C['projetos']))}</ul></section>
 <section class="noite" id="tcc"><div class="tc"><div><h2>{e(T['titulo'])}</h2><p class="lead">{e(T['texto'])}</p><p class="acoes"><a class="bt" href="{T['riunir']}" {ext}>Ler o TCC na UNIR</a><a href="{T['mapa']}" {ext}>Abrir o mapa</a><a href="{T['cenarios']}" {ext}>Ver os cenários</a></p></div>
-<!-- vídeo da defesa entra no lugar desta foto --><figure class="tf">{img('guapore','Emanuel sentado na proa de um barco, olhando para a margem do rio Guaporé')}<figcaption>Rio Guaporé, em Porto Rolim, outubro de 2026.</figcaption></figure></div>
-<dl class="num">{''.join(f'<div data-q><dt>{e(b)}</dt><dd>{e(a)}</dd></div>' for a,b in T['numeros'])}</dl><p class="fonte">Fonte dos números: <a href="{T['riunir']}" {ext}>TCC, UNIR, 2026</a>.</p><p class="limite">{e(T['limite'])}</p></section>
-<section class="papel" id="percurso"><h2>Percurso</h2><div class="pc"><ol class="linha">{''.join(f'<li data-q><span>{e(p["quando"])}</span><h3>{e(p["nome"])}</h3><p>{e(p["texto"])}</p></li>' for p in C['percurso'])}</ol>
-<figure class="mapa"><svg viewBox="-40 -20 860 860" role="img" aria-label="Mapa de Rondônia com Rolim de Moura, Alta Floresta d’Oeste, Terra Indígena Sete de Setembro e o rio Guaporé"><polygon points="{pts}"/><g class="r">{rio}</g><g class="p">{pin}</g></svg><figcaption>Lugares em que trabalhei ou pesquisei. Posições aproximadas. Contorno: IBGE.</figcaption></figure></div></section>
+<div class="vd" data-v="{T['video']}"><button type="button" class="vp">{img('defesa','')}<span>{ic('play')}Assistir à defesa do TCC</span></button><p class="ct">{''.join(f'<button type="button" data-t="{t}">{e(n)}</button>' for n,t in T['partes'])}</p>{link('Abrir no YouTube','https://www.youtube.com/watch?v='+T['video'],'ln')}</div></div>
+<dl class="num">{''.join(f'<div data-q><dt>{e(b)}</dt><dd>{e(a)}</dd></div>' for a,b in T['numeros'])}</dl><p class="fonte">Fonte dos números: <a href="{T['riunir']}" {ext}>TCC, UNIR, 2026</a>.</p><h3 class="sb">Quanto de areia aparece</h3>{corredor()}<p class="limite">{e(T['limite'])}</p>
+<h3 class="sb">Quatro áreas de perto</h3><div class="pn"><div class="pc1"><canvas role="img" aria-label="Praias em volta de cada área de estudo, ano a ano"></canvas></div><div class="pi1"><div class="pt1" role="group" aria-label="Área de estudo">{''.join(f'<button type="button" aria-pressed="{"true" if k==0 else "false"}">{q[0]}</button>' for k,q in enumerate(D['polos']))}</div><h4></h4><dl><div><dt>Tipo de trecho</dt><dd></dd></div><div><dt>Areia média, 2017 a 2026</dt><dd></dd></div><div><dt>Na seca de 2024</dt><dd></dd></div></dl></div></div>
+<h3 class="sb">Como o estudo funciona</h3>{metodo}</section>
+<section class="papel" id="tecnologias"><h2>O que usei e para quê</h2><ul class="sk">{''.join(f'<li data-q>{lg(l)}<div><h3>{e(a)}</h3><p>{e(b)}</p></div></li>' for l,a,b in C['stack'])}</ul></section>
+<section class="papel" id="percurso"><h2>Percurso</h2><figure class="mapa">{mapa3}<figcaption>Lugares em que trabalhei ou pesquisei. Posições aproximadas. Contorno: IBGE.</figcaption></figure><ol class="linha">{''.join(map(passo,C['percurso']))}</ol></section>
 <section class="papel" id="formacao"><h2>Formação e habilidades</h2><p class="grad" data-q><b>Engenharia Florestal, UNIR, campus Rolim de Moura.</b> Curso concluído em 2026. {e(C['situacao'])}</p>
 <h3 class="cur c1">Base em ciências agrárias</h3><p class="fonte">Disciplinas em que fui aprovado na UNIR.</p><div class="hab">{''.join(f'<div data-q><h3>{e(g)}</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in v)}</ul></div>' for g,v in C['agrarias'].items())}</div>
 <h3 class="cur">Tecnologia e ferramentas</h3><div class="hab">{''.join(f'<div data-q><h3>{e(g)}</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in v)}</ul></div>' for g,v in C['habilidades'].items())}</div>
-<h3 class="cur">Geotecnologia e cursos</h3><ul class="cursos">{''.join(f'<li data-q><b>{e(a)}</b><span>{e(b)}</span></li>' for a,b in C['cursos'])}</ul></section></main>
-<footer><p>Tem um rio, uma área ou uma planilha que precisa virar mapa?</p><span class="disp">Tenho interesse em projetos, consultoria e pesquisa em ciências agrárias e ambientais.</span><div class="fim"><a class="bt" href="{L['E-mail']}">Escrever para Emanuel</a><a href="Curriculo_Emanuel_Santana.pdf">Baixar o currículo</a><a href="{L['LinkedIn']}" {ext}>LinkedIn</a><a href="{L['Lattes']}" {ext}>Lattes</a><a href="{L['ORCID']}" {ext}>ORCID</a><a href="{L['GitHub']}" {ext}>GitHub</a></div><small>Código desenvolvido com assistentes de IA e revisão do autor. Fontes Montserrat e Inter. Ícones Lucide. Faixa e barra adaptadas da Magic UI (MIT).</small></footer>
+<h3 class="cur">Geotecnologia e cursos</h3><ul class="cursos">{''.join(f'<li data-q><b>{e(a)}</b><span>{e(b)}</span></li>' for a,b in C['cursos'])}</ul></section></div>
+<section class="fecho" id="contato"><p>Tem um rio, uma área ou uma planilha que precisa virar mapa?</p><span class="disp">Tenho interesse em projetos, consultoria e pesquisa em ciências agrárias e ambientais.</span><div class="fim"><a class="bt" href="{L['E-mail']}">Escrever para Emanuel</a><a href="Curriculo_Emanuel_Santana.pdf">Baixar o currículo</a><a href="{L['LinkedIn']}" {ext}>LinkedIn</a><a href="{L['Lattes']}" {ext}>Lattes</a><a href="{L['ORCID']}" {ext}>ORCID</a><a href="{L['GitHub']}" {ext}>GitHub</a></div><small>Código desenvolvido com assistentes de IA e revisão do autor. Fontes Montserrat e Inter. Ícones Lucide e Simple Icons. As marcas pertencem aos seus donos. Faixa e barra adaptadas da Magic UI (MIT).</small></section>
 <nav class="dock" aria-label="Perfis e contato">{dock}</nav>
-<dialog id="busca" aria-label="Buscar no portfólio"><form method="dialog"><label for="q">Buscar em projetos, cursos e habilidades</label><div><input id="q" type="search" autocomplete="off" placeholder="Ex.: QGIS"><button>Fechar</button></div></form><ul id="res"></ul><p id="vazio" hidden>Nada encontrado. Tente uma ferramenta, como QGIS, ou um lugar, como Guaporé.</p></dialog>
+<dialog id="busca" aria-label="Buscar no portfólio"><form method="dialog"><label for="q">Buscar em projetos, cursos e habilidades</label><div><input id="q" type="search" autocomplete="off" placeholder="Ex.: QGIS"><button>Fechar</button></div></form><ul id="res"></ul><p id="vazio" hidden>Nada encontrado. Tente uma ferramenta, como QGIS, ou um lugar, como Guaporé.</p></dialog></div><!--/PAE-->
 <script src="app.js" defer></script></body></html>'''
+def escopo(c,pre='.pae'):
+    o='';i=0;c=re.sub(r'/\*.*?\*/','',c,flags=re.S)
+    while i<len(c):
+        a=c.find('{',i)
+        if a<0: break
+        h=c[i:a].strip();n=1;k=a+1
+        while n: n+={'{':1,'}':-1}.get(c[k],0);k+=1
+        corpo=c[a+1:k-1];i=k
+        if h.startswith(('@media','@supports')): o+=h+'{'+escopo(corpo,pre)+'}\n'
+        elif h[0]=='@': o+=h+'{'+corpo+'}\n'
+        else:
+            q=[x.strip() for x in re.split(r',(?![^(]*\))',h)]
+            o+=','.join(pre if x in(':root','body') else x if x=='html' else pre+' '+x for x in q)+'{'+corpo+'}\n'
+    return o
+pathlib.Path('site/estilo.css').write_text('/* Gerado de estilo.src.css. Faixa adaptada de Magic UI Marquee (MIT, (c) Magic UI) */\n'+escopo(pathlib.Path('estilo.src.css').read_text(encoding='utf-8')),encoding='utf-8',newline='\n')
 pathlib.Path('site/index.html').write_text(H,encoding='utf-8'); json.dump(C,open('site/dados/curriculo.json','w',encoding='utf-8'),ensure_ascii=False,indent=1); print('ok',len(H))

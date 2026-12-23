@@ -11,7 +11,7 @@ SITE='https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geo
 CEN='https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/projecao-2027-2030.html'
 RI='https://ri.unir.br/handle/123456789/7525'
 ART='https://periodicos.unir.br/index.php/rolimdemoura/article/download/7399/1390/29124'
-CONT='Rolim de Moura (RO) | [Portfólio](https://agenciacriativoprime.com.br/emanuel-santana/) | [emanuelnerilima@gmail.com](mailto:emanuelnerilima@gmail.com) | [Lattes](http://lattes.cnpq.br/7449308433477418) | [LinkedIn](https://www.linkedin.com/in/emanuelnsantana) | [ORCID 0009-0004-4390-1674](https://orcid.org/0009-0004-4390-1674)'
+CONT='Rolim de Moura (RO) | [Portfólio](https://agenciacriativoprime.com.br/portfolios/engenheiroflorestalemanueljosenerisantana/) | [emanuelnerilima@gmail.com](mailto:emanuelnerilima@gmail.com) | [Lattes](http://lattes.cnpq.br/7449308433477418) | [LinkedIn](https://www.linkedin.com/in/emanuelnsantana) | [ORCID 0009-0004-4390-1674](https://orcid.org/0009-0004-4390-1674)'
 B=[
 ('h','Perfil'),
 ('p','Uno trabalho de campo, sensoriamento remoto e programação para produzir mapas, painéis e ferramentas de coleta. Concluí a graduação em Engenharia Florestal na UNIR em 2026; a colação de grau e o diploma estão em tramitação. Tenho interesse em projetos, consultoria e pesquisa em ciências agrárias e ambientais.'),
@@ -25,22 +25,22 @@ B=[
 ('t','Guaporé GeoAI Hub: do satélite ao painel (TCC, 2026)'),
 ('b','Reuni Sentinel-1, Sentinel-2, Landsat 8/9, Dynamic World, chuva CHIRPS, índices climáticos da NOAA e cotas da ANA no Google Earth Engine e em Python.'),
 ('b','Comparei SVM, Random Forest e ExtraTrees na classificação de areia, água e vegetação. A classificação retrospectiva teve 95,22% de acurácia e 69,58% de IoU para areia.'),
-('b','Inventariei 1.234 praias em 1.436,87 km de rio e publiquei o [mapa interativo de 2022 a 2026]('+SITE+') e os [cenários para 2027–2030]('+CEN+').'),
+('b','Inventariei 1.234 praias em 1.436,87 km de rio e publiquei o [mapa interativo de 2022 a 2026]('+SITE+') e os [cenários até 2030]('+CEN+').'),
 ('t','Ecoporé/RESEBA, atividade voluntária (início em set. 2025)'),
 ('b','Apoiei atividades com sementes nativas, viveiro e cartilha técnica, com expedição à Terra Indígena Sete de Setembro, do povo Paiter Suruí.'),
 ('b','Criei a Trilha RESEBA, [jogo web](https://agenciacriativoprime.com.br/portfolio/jogos/trilha-ecologica/) sobre análise de sementes florestais, para uso em sala de aula.'),
+('t','Atuação independente'),
+('b','Freelancer em design, multimídia e programação na Workana, a partir de 2015. Fotografia e edição desde 2009.'),
 ('h','Publicações'),
-('b','LIMA, E. J. N. S. Modelagem da dinâmica espaço-temporal de bancos de areia no rio Guaporé (Amazônia Sul-Ocidental). TCC, UNIR, 2026. [ri.unir.br/handle/123456789/7525]('+RI+').'),
+('b','LIMA, E. J. N. S. Modelagem da dinâmica espaço-temporal de bancos de areia no rio Guaporé (Amazônia Sul-Ocidental). TCC, UNIR, 2026. [ri.unir.br/handle/123456789/7525]('+RI+') e [vídeo da defesa](https://www.youtube.com/watch?v=35KTS_-EYzc).'),
 ('b','Coautor de “Hidrogeomorfometria da microbacia do rio Lagarto, Amazônia Ocidental, Brasil”. Revista Brasileira de Ciências da Amazônia, v. 13, n. 1, 2024. [Artigo]('+ART+').'),
 ('h','Formação e cursos'),
-('b','Engenharia Florestal, Universidade Federal de Rondônia (UNIR), campus Rolim de Moura. Curso concluído em 2026, colação de grau e diploma em tramitação.'),
+('b','Engenharia Florestal, Universidade Federal de Rondônia (UNIR), campus Rolim de Moura. Curso concluído em 2026, colação de grau e diploma em tramitação. Ainda sem registro no CREA.'),
 ('b','Geotecnologias: Geoprocessamento I e II (160 horas, nota 10 no segundo), Sensoriamento Remoto (60 horas) e Topografia I e II (120 horas).'),
 ('b','Ciências agrárias: fertilidade e manejo de solos, sementes e viveiros, sistemas agroflorestais, dendrometria, inventário, manejo de florestas nativas, bacias hidrográficas, recuperação de áreas degradadas e legislação florestal.'),
 ('b','Cursos: Formação Metodológica do SENAR para Instrutores (20 horas, 2025), Excel com Inteligência Artificial, Santander/DIO (26 horas, 2025), Gestão de Projetos e Métodos Agile, Santander (8 horas, 2025) e Inteligência Artificial e Produtividade, Google/Santander (4 horas, 2024).'),
 ('h','Ferramentas'),
-('p','Google Earth Engine, Python, Google Colab, QGIS, BigQuery (consulta de tabelas), HTML, CSS, JavaScript e WordPress. Uso assistentes de código com IA e reviso o resultado; esse uso está declarado no TCC.'),
-('h','Registro profissional'),
-('p','Ainda não tenho registro no CREA. O pedido depende da colação de grau e do diploma.'),
+('p','Google Earth Engine, Python, Google Colab, QGIS, BigQuery (consulta de tabelas), HTML, CSS, JavaScript e WordPress. Uso assistentes de código com IA e reviso o resultado.'),
 ]
 L=re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
 def H(s):

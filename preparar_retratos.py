@@ -10,4 +10,7 @@ def s(i,n,box,w,cor=1):
     i.save(f'site/img/{n}.webp',quality=82,method=6);print(n,i.size)
 s(g('J81A3719'),'retrato',(.22,.0,.88,.44),480)
 s(g('7d8e4eaa'),'campo',(0,0,1,1),1200)
-s(g('J81A0850'),'guapore',(0,0,1,1),1400,.6)
+
+s(g('J81A0851'),'guapore',(0,0,1,1),1400,.6)
+s(g('J81A0842'),'barco',(0,0,1,1),1100,.65)
+s(g('J81A3714'),'defesa',(0,.0,1,.42),1200)

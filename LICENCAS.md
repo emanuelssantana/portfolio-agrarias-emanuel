@@ -25,3 +25,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+- **Simple Icons** (CC0 1.0), pasta `logos/`. As marcas pertencem aos seus donos e aparecem só para indicar as ferramentas usadas.
+- **Logos do SENAR, da SEDAM/RO, da Ecoporé e da RESEBA**: usadas só para identificar onde a experiência ocorreu. Não indicam apoio dessas instituições.
+- **Fotos**: Emanuel Santana.

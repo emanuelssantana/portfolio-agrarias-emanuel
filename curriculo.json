@@ -64,83 +64,193 @@
    "id": "registro",
    "nome": "Fotografia e vídeo de campo",
    "texto": "Registro de expedições e vídeos que explicam projetos florestais.",
-   "img": "rio",
-   "alt": "Margem de rio com vegetação densa refletida na água"
+   "img": "p-ave",
+   "alt": "Tuiuiú em uma praia do rio Guaporé"
   }
  ],
  "projetos": [
   {
    "nome": "Guaporé GeoAI Hub",
    "ano": "2026",
-   "texto": "Mapa interativo das praias do rio Guaporé, com séries por ano e cenários até 2030.",
    "img": "proj-guapore",
-   "url": "https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/observado-2022-2026.html",
-   "acao": "Abrir o mapa"
-  },
-  {
-   "nome": "Ficha digital de vistoria",
-   "ano": "2026",
-   "texto": "Protótipo do estágio na SEDAM, com 37 perguntas para outorga de água. Não foi adotado oficialmente.",
-   "img": "ficha"
-  },
-  {
-   "nome": "Trilha RESEBA",
-   "ano": "2026",
-   "texto": "Jogo web sobre análise de sementes florestais, para uso em sala de aula.",
-   "img": "proj-trilha",
-   "url": "https://agenciacriativoprime.com.br/portfolio/jogos/trilha-ecologica/",
-   "acao": "Jogar"
-  },
-  {
-   "nome": "Microbacia do rio Lagarto",
-   "ano": "2024",
-   "texto": "Artigo em coautoria sobre relevo e drenagem, na Revista Brasileira de Ciências da Amazônia.",
-   "img": "proj-artigo",
-   "url": "https://periodicos.unir.br/index.php/rolimdemoura/article/download/7399/1390/29124",
-   "acao": "Ler o artigo"
+   "problema": "As praias do Guaporé mudam de tamanho a cada seca e cheia.",
+   "fiz": "Medi as praias por satélite e relacionei com o nível do rio e o clima.",
+   "resultado": "1.234 praias em um mapa aberto, com cenários até 2030.",
+   "logos": [
+    "googleearthengine",
+    "python",
+    "scikitlearn",
+    "javascript"
+   ],
+   "botoes": [
+    [
+     "Abrir o mapa",
+     "https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/observado-2022-2026.html"
+    ],
+    [
+     "Ver os cenários",
+     "https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/projecao-2027-2030.html"
+    ]
+   ]
   },
   {
    "nome": "Viveiro Amor Verde",
    "ano": "UNIR",
-   "texto": "Projeto de viveiro florestal modelado em 3D no SketchUp.",
    "img": "proj-viveiro",
-   "url": "https://www.youtube.com/watch?v=q7EDrSjf_z0",
-   "acao": "Ver o vídeo"
+   "problema": "Planejar um viveiro florestal antes de construir.",
+   "fiz": "Modelei a estrutura em 3D.",
+   "resultado": "Vídeo que percorre o projeto.",
+   "logos": [
+    "sketchup"
+   ],
+   "botoes": [
+    [
+     "Ver o vídeo",
+     "https://www.youtube.com/watch?v=q7EDrSjf_z0"
+    ]
+   ]
   },
   {
-   "nome": "Praça dos Imigrantes",
+   "nome": "Revitalização da Praça dos Imigrantes",
    "ano": "UNIR",
-   "texto": "Proposta de paisagismo e revitalização para Rolim de Moura, com levantamento e modelo 3D.",
    "img": "proj-praca",
-   "url": "https://www.youtube.com/watch?v=LITwlj-lcrA",
-   "acao": "Ver o vídeo"
+   "problema": "Dar novo uso a uma praça de Rolim de Moura.",
+   "fiz": "Fiz levantamento no local, paisagismo e modelo 3D.",
+   "resultado": "Proposta apresentada em vídeo.",
+   "logos": [
+    "sketchup"
+   ],
+   "botoes": [
+    [
+     "Ver o vídeo",
+     "https://www.youtube.com/watch?v=LITwlj-lcrA"
+    ]
+   ]
+  },
+  {
+   "nome": "Microbacia do rio Lagarto",
+   "ano": "2024",
+   "img": "proj-artigo",
+   "problema": "Conhecer o relevo e a drenagem para planejar o uso da microbacia.",
+   "fiz": "Fui coautor, em equipe com o professor Jhony Vendruscolo.",
+   "resultado": "Artigo publicado na Revista Brasileira de Ciências da Amazônia.",
+   "logos": [
+    "*layers"
+   ],
+   "botoes": [
+    [
+     "Ler o artigo",
+     "https://periodicos.unir.br/index.php/rolimdemoura/article/download/7399/1390/29124"
+    ]
+   ]
+  },
+  {
+   "nome": "Trilha RESEBA",
+   "ano": "2026",
+   "img": "proj-trilha",
+   "problema": "Ensinar análise de sementes florestais em sala de aula.",
+   "fiz": "Criei um jogo de tabuleiro para a web.",
+   "resultado": "Jogo aberto, direto no navegador.",
+   "logos": [
+    "javascript",
+    "html5"
+   ],
+   "botoes": [
+    [
+     "Jogar",
+     "https://agenciacriativoprime.com.br/portfolio/jogos/trilha-ecologica/"
+    ]
+   ]
+  },
+  {
+   "nome": "Ficha digital de vistoria",
+   "ano": "2026",
+   "img": "ficha",
+   "problema": "Preencher 94 itens em papel durante a vistoria é pouco prático.",
+   "fiz": "Separei 37 perguntas de outorga em uma ficha que funciona sem internet.",
+   "resultado": "Protótipo testado em campo no estágio. Não foi adotado oficialmente.",
+   "logos": [
+    "html5",
+    "javascript"
+   ],
+   "botoes": [
+    [
+     "Pedir demonstração",
+     "mailto:emanuelnerilima@gmail.com?subject=Ficha%20digital%20de%20vistoria"
+    ]
+   ]
   }
  ],
  "percurso": [
   {
-   "quando": "2024",
-   "nome": "Primeiro artigo científico",
-   "texto": "Coautoria sobre a microbacia do rio Lagarto."
+   "logo": "adobelightroom",
+   "quando": "Desde 2009",
+   "nome": "Fotografia e audiovisual",
+   "texto": "Fotografia, edição e vídeo, hoje também em campo e em projetos ambientais."
   },
   {
+   "logo": "*monitor",
+   "quando": "Antes da graduação",
+   "nome": "Instrutor de informática",
+   "texto": "Aulas para turmas e alunos particulares em Rolim de Moura."
+  },
+  {
+   "logo": "*briefcase",
+   "quando": "A partir de 2015",
+   "nome": "Freelancer na Workana, Fiverr e Upwork",
+   "texto": "Design, multimídia e programação para clientes de várias áreas, com apoio a engenheiros."
+  },
+  {
+   "logo": "UNIR",
+   "quando": "2017 a 2026",
+   "nome": "Engenharia Florestal na UNIR",
+   "texto": "Curso concluído em 2026. Colação de grau e diploma em tramitação."
+  },
+  {
+   "logo": "*book-open",
+   "quando": "2024",
+   "nome": "Artigo publicado",
+   "texto": "Hidrogeomorfometria da microbacia do rio Lagarto, em coautoria.",
+   "botao": [
+    "Ler o artigo",
+    "https://periodicos.unir.br/index.php/rolimdemoura/article/download/7399/1390/29124"
+   ]
+  },
+  {
+   "logo": "i-senar",
    "quando": "Abr. e maio de 2025",
    "nome": "SENAR",
    "texto": "Formação Metodológica para Instrutores: quatro cursos, 20 horas."
   },
   {
+   "logo": "i-reseba",
    "quando": "Desde set. de 2025",
-   "nome": "Ecoporé/RESEBA",
-   "texto": "Atividade voluntária com sementes nativas, viveiro e cartilha, com expedição à Terra Indígena Sete de Setembro."
+   "nome": "Ecoporé e RESEBA",
+   "texto": "Atividade voluntária com sementes nativas, viveiro e cartilha, e expedição à Terra Indígena Sete de Setembro.",
+   "botao": [
+    "Jogar a Trilha RESEBA",
+    "https://agenciacriativoprime.com.br/portfolio/jogos/trilha-ecologica/"
+   ]
   },
   {
+   "logo": "i-sedam",
    "quando": "Set. a dez. de 2026",
    "nome": "Estágio na SEDAM/RO",
-   "texto": "320 horas em Alta Floresta d’Oeste: vistorias, licenciamento, inventário em campo e saída ao rio Guaporé."
+   "texto": "320 horas em Alta Floresta d’Oeste: vistorias, licenciamento, inventário em campo e saída ao rio Guaporé.",
+   "botao": [
+    "Ver as atividades",
+    "#campo"
+   ]
   },
   {
+   "logo": "UNIR",
    "quando": "Dezembro de 2026",
    "nome": "TCC aprovado e publicado",
-   "texto": "Dinâmica dos bancos de areia do rio Guaporé, no repositório da UNIR."
+   "texto": "Bancos de areia do rio Guaporé, no repositório da UNIR.",
+   "botao": [
+    "Ler o TCC",
+    "https://ri.unir.br/handle/123456789/7525"
+   ]
   }
  ],
  "tcc": {
@@ -167,7 +277,30 @@
     "de IoU para areia, a medida mais exigente"
    ]
   ],
-  "limite": "No teste de previsão de área, o modelo errou um pouco mais do que repetir o valor do ano anterior. Por isso, os cenários servem para planejar, não para prever um número exato."
+  "limite": "No teste de previsão de área, o modelo errou um pouco mais do que repetir o valor do ano anterior. Por isso, os cenários servem para planejar, não para prever um número exato.",
+  "video": "35KTS_-EYzc",
+  "partes": [
+   [
+    "Introdução",
+    126
+   ],
+   [
+    "Método",
+    395
+   ],
+   [
+    "Resultados",
+    965
+   ],
+   [
+    "Cenários até 2030",
+    1194
+   ],
+   [
+    "Demonstração do painel",
+    7586
+   ]
+  ]
  },
  "habilidades": {
   "Satélite e clima": [
@@ -230,7 +363,7 @@
  ],
  "campo": {
   "foto": "Emanuel fotografa a margem do rio, de colete salva-vidas, dentro de um barco",
-  "legenda": "Registro fotográfico no rio Guaporé, em Porto Rolim, durante o estágio. Outubro de 2026.",
+  "legenda": "No rio Guaporé, durante o estágio. Outubro de 2026.",
   "intro": "No estágio na SEDAM em Alta Floresta d’Oeste, participei destas atividades sob supervisão.",
   "itens": [
    [
@@ -282,5 +415,159 @@
    "Legislação florestal",
    "Avaliação e perícias florestais"
   ]
- }
+ },
+ "faixa": [
+  [
+   "googleearthengine",
+   "Google Earth Engine"
+  ],
+  [
+   "qgis",
+   "QGIS"
+  ],
+  [
+   "python",
+   "Python"
+  ],
+  [
+   "scikitlearn",
+   "scikit-learn"
+  ],
+  [
+   "googlecolab",
+   "Google Colab"
+  ],
+  [
+   "googlebigquery",
+   "BigQuery"
+  ],
+  [
+   "nasa",
+   "Landsat 8/9"
+  ],
+  [
+   "*satellite",
+   "Sentinel-1 e 2"
+  ],
+  [
+   "javascript",
+   "JavaScript"
+  ],
+  [
+   "html5",
+   "HTML e CSS"
+  ],
+  [
+   "wordpress",
+   "WordPress"
+  ],
+  [
+   "sketchup",
+   "SketchUp"
+  ],
+  [
+   "adobelightroom",
+   "Lightroom"
+  ],
+  [
+   "adobephotoshop",
+   "Photoshop"
+  ]
+ ],
+ "stack": [
+  [
+   "googleearthengine",
+   "Google Earth Engine",
+   "Filtrei as imagens por data e nuvem, calculei índices e medi as áreas de areia."
+  ],
+  [
+   "*satellite",
+   "Sentinel-2, sensor óptico",
+   "Bandas B2, B3, B4 e B8, de 10 m, e B11, de 20 m, para separar água, vegetação e areia."
+  ],
+  [
+   "nasa",
+   "Landsat 8 e 9",
+   "Bandas B2 a B6, de 30 m, como segunda medida da areia."
+  ],
+  [
+   "*satellite",
+   "Sentinel-1, radar",
+   "Banda C, nos modos VV e VH, para ver a água mesmo com nuvens."
+  ],
+  [
+   "*layers",
+   "Dynamic World e Satellite Embedding",
+   "Probabilidade de solo exposto e 64 valores que resumem cada ponto no ano."
+  ],
+  [
+   "*droplets",
+   "ANA, CHIRPS e NOAA",
+   "Nível do rio desde 1983, chuva e índices de El Niño e do Atlântico."
+  ],
+  [
+   "python",
+   "Python, scikit-learn e Optuna",
+   "Comparei SVM, Random Forest, ExtraTrees e Gradient Boosting, com mil rodadas de ajuste."
+  ],
+  [
+   "googlecolab",
+   "Google Colab",
+   "Rodei as análises em cadernos que podem ser repetidos."
+  ],
+  [
+   "googlebigquery",
+   "BigQuery",
+   "Consultei as tabelas do projeto."
+  ],
+  [
+   "qgis",
+   "QGIS",
+   "Cruzei perímetros, pontos cadastrais e imagens no estágio."
+  ],
+  [
+   "javascript",
+   "JavaScript, HTML e CSS",
+   "Fiz painéis, a ficha sem internet e o jogo de sementes."
+  ],
+  [
+   "sketchup",
+   "SketchUp",
+   "Modelei o viveiro e a praça em 3D."
+  ]
+ ],
+ "paisagens": [
+  [
+   "mata",
+   "Mata na margem do Guaporé"
+  ],
+  [
+   "praia",
+   "Praia na seca"
+  ],
+  [
+   "ave",
+   "Tuiuiú na areia"
+  ],
+  [
+   "quelonio",
+   "Quelônio em praia do Guaporé"
+  ],
+  [
+   "galhos",
+   "Margem com árvores secas"
+  ],
+  [
+   "jacare",
+   "Jacaré na beira da água"
+  ],
+  [
+   "largo",
+   "Areia que aparece na vazante"
+  ],
+  [
+   "florada",
+   "Florada na mata ciliar"
+  ]
+ ]
 }
