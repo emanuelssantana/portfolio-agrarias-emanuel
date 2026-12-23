@@ -3,7 +3,7 @@
 Site de portfólio e currículo em sensoriamento remoto, geoprocessamento e floresta, em Rondônia. A capa desenha o rio Guaporé com as 1.234 praias inventariadas no [TCC](https://ri.unir.br/handle/123456789/7525), ano a ano.
 
 - **Demonstração:** https://huggingface.co/spaces/emanuelssantana/portfolio-agrarias-emanuel
-- **Endereço oficial, em WordPress:** https://agenciacriativoprime.com.br/emanuel-santana/ (em publicação)
+- **Endereço oficial, em WordPress:** https://agenciacriativoprime.com.br/emanuel-santana/ (no ar desde 23/12/2026)
 
 ## Como funciona
 | Arquivo | Uso |
