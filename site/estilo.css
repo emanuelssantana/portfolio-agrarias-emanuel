@@ -331,7 +331,7 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .pae .dq{all:unset;cursor:help;border-bottom:1.5px dotted #0b232988;padding:4px 0}
 .pae .dq:focus-visible{outline:3px solid var(--brasa);outline-offset:3px;border-radius:4px}
 .pae .dq+span{position:absolute;z-index:5;left:0;bottom:calc(100% + 6px);width:min(270px,80vw);background:var(--rio);color:#fff;font-size:15px;line-height:1.45;padding:12px 14px;border-radius:12px;opacity:0;visibility:hidden;transition:opacity .15s}
-.pae .dq:hover+span,.pae .dq:focus+span{opacity:1;visibility:visible}
+.pae .dq:hover+span,.pae .dq:focus-visible+span,.pae .dq.ab+span{opacity:1;visibility:visible}
 @media(max-width:1000px){.pae .gt ul{grid-template-columns:1fr 1fr}
 }
 @media(max-width:600px){.pae .gt ul{grid-template-columns:1fr}
