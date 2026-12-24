@@ -4,6 +4,20 @@
  "local": "Rolim de Moura, Rondônia",
  "titulo": "Engenharia florestal com satélite, mapas e dados",
  "intro": "Transformo dados de satélite, clima e campo em mapas ao vivo, painéis e ferramentas para decisão. Do levantamento em campo à página publicada.",
+ "especialidades": [
+  [
+   "Satélite e dados:",
+   "sensoriamento remoto, Google Earth Engine, Python e aprendizado de máquina"
+  ],
+  [
+   "Mapas e sistemas:",
+   "geoprocessamento, painéis na web e monitoramento de fogo ao vivo"
+  ],
+  [
+   "Campo e floresta:",
+   "inventário florestal, vistoria ambiental, viveiro e sementes nativas"
+  ]
+ ],
  "situacao": "Colação de grau e diploma em tramitação.",
  "links": {
   "Lattes": "https://lattes.cnpq.br/7449308433477418",
