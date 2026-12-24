@@ -97,9 +97,9 @@
    "nome": "Mapa de fogo do Norte do Brasil",
    "ano": "2026",
    "img": "proj-fogo",
-   "problema": "Os focos de calor aparecem em tabelas e mapas difíceis de ler.",
-   "fiz": "Desenhei um mapa próprio, que passa os sete últimos dias e resume cada estado.",
-   "resultado": "Leitura simples para qualquer pessoa e análise técnica no mesmo lugar.",
+   "problema": "Fogo e fumaça aparecem em tabelas e mapas difíceis de ler.",
+   "fiz": "Criei um mapa com as últimas 24 horas, 60 dias, a série desde 2003 e a comparação de dias com e sem fumaça.",
+   "resultado": "Sinais de atenção por município e uma explicação de como cada satélite enxerga o fogo.",
    "logos": [
     "javascript",
     "html5"
@@ -108,10 +108,6 @@
     [
      "Abrir o mapa de fogo",
      "https://agenciacriativoprime.com.br/engenhariaflorestal/mapadefogonortebrasil/"
-    ],
-    [
-     "Ver o código",
-     "https://github.com/emanuelssantana/painel-fogo-amazonia"
     ]
    ]
   },
