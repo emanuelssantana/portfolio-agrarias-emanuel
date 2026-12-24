@@ -3,8 +3,8 @@
  "nomeCompleto": "Emanuel José Neri Santana de Lima",
  "local": "Rolim de Moura, Rondônia",
  "titulo": "Engenharia florestal com satélite, mapas e dados",
- "intro": "Vou a campo, organizo os dados e transformo tudo em mapas e ferramentas fáceis de abrir. Concluí a graduação em Engenharia Florestal na UNIR em 2026.",
- "situacao": "Colação de grau e diploma em tramitação. Ainda sem registro no CREA.",
+ "intro": "Transformo dados de satélite, clima e campo em mapas ao vivo, painéis e ferramentas para decisão. Do levantamento em campo à página publicada.",
+ "situacao": "Colação de grau e diploma em tramitação.",
  "links": {
   "Lattes": "https://lattes.cnpq.br/7449308433477418",
   "LinkedIn": "https://www.linkedin.com/in/emanuelnsantana",
@@ -61,6 +61,13 @@
    "icone": "satellite"
   },
   {
+   "id": "fogo",
+   "nome": "Monitoramento ao vivo",
+   "texto": "Mapa que lê focos de calor a cada 10 minutos e avisa quando um município foge do comum.",
+   "img": "fogo-tile",
+   "alt": "Mapa dos focos de calor nos sete estados do Norte"
+  },
+  {
    "id": "registro",
    "nome": "Fotografia e vídeo de campo",
    "texto": "Registro de expedições e vídeos que explicam projetos florestais.",
@@ -98,7 +105,7 @@
    "ano": "2026",
    "img": "proj-fogo",
    "problema": "Fogo e fumaça aparecem em tabelas e mapas difíceis de ler.",
-   "fiz": "Criei um mapa ao vivo, que lê os satélites a cada 10 minutos, com 60 dias, série desde 2003 e comparação de fumaça.",
+   "fiz": "Criei um mapa ao vivo, que lê os focos do INPE a cada 10 minutos, com 60 dias, série desde 2003 e comparação de fumaça.",
    "resultado": "Avisos automáticos por município e uma explicação de como cada satélite enxerga o fogo.",
    "logos": [
     "javascript",
@@ -190,7 +197,7 @@
    "img": "ficha",
    "problema": "Preencher 94 itens em papel durante a vistoria é pouco prático.",
    "fiz": "Separei 37 perguntas de outorga em uma ficha que funciona sem internet.",
-   "resultado": "Protótipo testado em campo no estágio. Não foi adotado oficialmente.",
+   "resultado": "Protótipo testado em campo, com coordenadas e fotos no mesmo registro.",
    "logos": [
     "html5",
     "javascript"
