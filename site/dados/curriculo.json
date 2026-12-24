@@ -94,20 +94,20 @@
    ]
   },
   {
-   "nome": "Painel do Fogo na Amazônia",
-   "ano": "2026, protótipo",
+   "nome": "Mapa de fogo do Norte do Brasil",
+   "ano": "2026",
    "img": "proj-fogo",
-   "problema": "Os dados de fogo, vento e áreas protegidas ficam em sites separados.",
-   "fiz": "Juntei tudo em um mapa que lê os focos diários do INPE.",
-   "resultado": "Protótipo aberto, com modo simples e modo científico.",
+   "problema": "Os focos de calor aparecem em tabelas e mapas difíceis de ler.",
+   "fiz": "Desenhei um mapa próprio, que passa os sete últimos dias e resume cada estado.",
+   "resultado": "Leitura simples para qualquer pessoa e análise técnica no mesmo lugar.",
    "logos": [
     "javascript",
     "html5"
    ],
    "botoes": [
     [
-     "Abrir o painel",
-     "https://emanuelssantana-painel-fogo-amazonia.static.hf.space/index.html"
+     "Abrir o mapa de fogo",
+     "https://agenciacriativoprime.com.br/engenhariaflorestal/mapadefogonortebrasil/"
     ],
     [
      "Ver o código",
