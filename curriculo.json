@@ -360,7 +360,44 @@
     "O modelo errou 5,61 hectares em média. Repetir o ano anterior errou 5,04."
    ]
   ],
-  "playlist": "PLJgd1EY_8gsk"
+  "playlist": "PLJgd1EY_8gsk",
+  "satelites": [
+   [
+    "s2",
+    "Sentinel-2",
+    "Óptico, pontos de 10 metros",
+    "Luz visível e infravermelho. Areia, água e mata refletem de jeitos diferentes, mas a nuvem tapa a imagem.",
+    "É a medida principal da areia e a base do inventário das praias."
+   ],
+   [
+    "l8",
+    "Landsat 8 e 9",
+    "Óptico, pontos de 30 metros",
+    "A mesma praia, vista por outra família de satélites, em pontos maiores.",
+    "Segunda medida da areia."
+   ],
+   [
+    "dw",
+    "Dynamic World",
+    "Mapa pronto, pontos de 10 metros",
+    "Um modelo do Google e do WRI lê o Sentinel-2 e dá a chance de cada ponto ser água, mata, solo exposto e outras classes.",
+    "Terceira medida da areia, com a classe de solo exposto."
+   ],
+   [
+    "s1",
+    "Sentinel-1",
+    "Radar de banda C, VV e VH",
+    "Envia o próprio sinal, que atravessa as nuvens. Água calma aparece escura.",
+    "Apoio para ver a água em dias de nuvem. Não entra na conta da área de areia."
+   ],
+   [
+    "em",
+    "Satellite Embedding",
+    "64 valores por ponto de 10 metros",
+    "Resume em 64 números o que vários sensores registraram no ano. Nenhum deles, sozinho, é uma cor.",
+    "Os modelos leem os 64 valores para separar areia, água e mata. Para 2026, juntei os valores de 2025, os últimos publicados, às imagens Sentinel-2 do ano."
+   ]
+  ]
  },
  "habilidades": {
   "Satélite e clima": [
@@ -573,7 +610,7 @@
   [
    "googlecolab",
    "Google Colab",
-   "Rodei as análises em cadernos que podem ser repetidos."
+   "Usei cadernos em Python para consultar imagens e testar modelos."
   ],
   [
    "googlebigquery",
@@ -649,5 +686,113 @@
   "Topografia I e II": "Dá precisão às medidas, aos perímetros e às coordenadas.",
   "Legislação florestal": "Define APP, reserva legal e licença, que aparecem nas vistorias.",
   "Avaliação e perícias florestais": "Ensina a registrar evidências que outra pessoa possa conferir."
+ },
+ "pesos": [
+  [
+   "Sentinel-2",
+   55
+  ],
+  [
+   "Landsat 8 e 9",
+   30
+  ],
+  [
+   "Dynamic World",
+   15
+  ]
+ ],
+ "dicas": {
+  "Google Earth Engine": [
+   "googleearthengine",
+   "Plataforma na nuvem em que medi a areia de cada ano."
+  ],
+  "Sentinel-1 e Sentinel-2": [
+   "*satellite",
+   "O radar vê a água sob nuvens. O óptico separa areia, água e mata."
+  ],
+  "Landsat 8/9": [
+   "nasa",
+   "Segunda medida da areia, com pontos de 30 metros."
+  ],
+  "Dynamic World": [
+   "*layers",
+   "Mapa mundial de cobertura da terra. Usei a classe de solo exposto."
+  ],
+  "CHIRPS": [
+   "*droplets",
+   "Chuva estimada desde 1981. Usei para comparar anos secos e chuvosos."
+  ],
+  "Índice ONI (NOAA)": [
+   "*waves",
+   "Mostra se o ano é de El Niño, La Niña ou neutro."
+  ],
+  "Cotas da ANA": [
+   "*waves",
+   "Nível do rio medido em Pimenteiras e no Príncipe da Beira."
+  ],
+  "QGIS": [
+   "qgis",
+   "Cruzei perímetros, pontos cadastrais e imagens no estágio."
+  ],
+  "Python": [
+   "python",
+   "Escrevi as rotinas de tabelas, modelos e gráficos da pesquisa."
+  ],
+  "Google Colab": [
+   "googlecolab",
+   "Cadernos em Python para consultar imagens e testar modelos."
+  ],
+  "Random Forest": [
+   "*trees",
+   "Junta o voto de muitas árvores de decisão. Entrou na comparação dos modelos."
+  ],
+  "ExtraTrees": [
+   "*trees",
+   "No teste de 2019 a 2026, teve 95,22% de acurácia e 69,58% de IoU para areia. Em 2025 e 2026, a IoU ficou perto de 43%."
+  ],
+  "SVM": [
+   "*target",
+   "Só com o Satellite Embedding, chegou a F1 de 91,62% para areia."
+  ],
+  "Gradient Boosting": [
+   "*target",
+   "Estima a área de areia a partir do rio e do clima, até 2030."
+  ],
+  "HTML, CSS e JavaScript": [
+   "html5",
+   "Fiz painéis, a ficha que funciona sem internet e o jogo de sementes."
+  ],
+  "WordPress": [
+   "wordpress",
+   "Publiquei este portfólio e o mapa de fogo com plugins próprios."
+  ],
+  "Painéis interativos": [
+   "*monitor",
+   "O mapa das praias e o mapa de fogo abrem direto no navegador."
+  ],
+  "BigQuery para consulta": [
+   "googlebigquery",
+   "Consultei as tabelas da pesquisa."
+  ],
+  "Vistoria ambiental": [
+   "*map-pinned",
+   "Acompanhei vistorias no estágio na SEDAM, sob supervisão."
+  ],
+  "Sementes nativas": [
+   "*sprout",
+   "Atividade voluntária com a RESEBA desde setembro de 2025."
+  ],
+  "Viveiro": [
+   "*sprout",
+   "Apoio na atividade voluntária e projeto 3D do Viveiro Amor Verde."
+  ],
+  "Cartilha técnica": [
+   "*book-open",
+   "Material da atividade voluntária com a Ecoporé e a RESEBA."
+  ],
+  "Fotografia de campo": [
+   "adobelightroom",
+   "Registro de árvores, vistorias e praias do Guaporé."
+  ]
  }
 }
