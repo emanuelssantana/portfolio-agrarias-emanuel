@@ -2,13 +2,13 @@
 /**
  * Plugin Name: Portfólio Agrárias - Emanuel Santana
  * Description: Portfólio em /portfolios/engenheiroflorestalemanueljosenerisantana/, com o cabeçalho e o rodapé do site. Não altera tema nem outras páginas. Para tirar do ar, desative o plugin.
- * Version: 1.2.1
+ * Version: 1.3.0
  * Requires PHP: 7.4
  * Author: Emanuel Santana
  */
 if (!defined('ABSPATH')) { exit; }
 
-const PAE_VERSAO = '1.2.1';
+const PAE_VERSAO = '1.3.0';
 const PAE_SLUG = 'engenheiroflorestalemanueljosenerisantana';
 const PAE_ANTIGO = 'emanuel-santana';
 const PAE_TITULO = 'Emanuel Santana: engenharia florestal com satélite e dados';

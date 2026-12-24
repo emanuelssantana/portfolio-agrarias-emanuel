@@ -6,7 +6,7 @@
  "intro": "Vou a campo, organizo os dados e transformo tudo em mapas e ferramentas fáceis de abrir. Concluí a graduação em Engenharia Florestal na UNIR em 2026.",
  "situacao": "Colação de grau e diploma em tramitação. Ainda sem registro no CREA.",
  "links": {
-  "Lattes": "http://lattes.cnpq.br/7449308433477418",
+  "Lattes": "https://lattes.cnpq.br/7449308433477418",
   "LinkedIn": "https://www.linkedin.com/in/emanuelnsantana",
   "ORCID": "https://orcid.org/0009-0004-4390-1674",
   "GitHub": "https://github.com/emanuelssantana/portfolio-agrarias-emanuel",
@@ -299,6 +299,36 @@
    [
     "Demonstração do painel",
     7586
+   ]
+  ],
+  "comparacao": [
+   [
+    "rio",
+    "Rio Lancang-Mekong, Ásia",
+    "Li, Fan e Yang, 2024",
+    "Com Sentinel-2, viram os bancos de areia diminuir entre 2019 e 2022. Ligaram isso à pouca chuva e a uma barragem.",
+    "Quando o rio baixa, aparece mais areia nas quatro áreas. Medi a área, não o volume."
+   ],
+   [
+    "clima",
+    "Amazônia central",
+    "Maciel e outros, 2024",
+    "Com radar, estimaram cerca de 8% menos água aberta nos meses secos de 2023.",
+    "A maior soma de areia nas quatro áreas veio em 2024: 165 hectares."
+   ],
+   [
+    "satelite",
+    "Nanning, China",
+    "Zheng, Huang e Yao, 2026",
+    "Com os 64 atributos do Satellite Embedding, acertaram 85% do uso do solo na cidade.",
+    "Os mesmos 64 atributos separaram a areia com F1 de 91,62%."
+   ],
+   [
+    "validacao",
+    "Tessália, Grécia",
+    "Drogkoula e outros, 2026",
+    "Os modelos venceram a repetição do valor anterior em séries preenchidas, mas pioraram só com dados reais.",
+    "O modelo errou 5,61 hectares em média. Repetir o ano anterior errou 5,04."
    ]
   ]
  },

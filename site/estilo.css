@@ -280,6 +280,43 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .pae .pr img{height:230px}
 .pae .bt,.pae .bt2{padding:0 18px}
 }
+.pae .d3,.pae .tile .d3{width:auto;height:auto;max-width:100%;object-fit:contain;display:block;animation:boia 6s ease-in-out calc(var(--d,0)*-1.1s) infinite alternate}
+@keyframes boia{from{transform:translateY(5px)}to{transform:translateY(-7px)}}
+.pae .t-satelite .tx{padding-right:230px}
+.pae .t-satelite .sat{position:absolute;right:24px;top:20px;width:190px}
+.pae .t-mapas .d3,.pae .t-modelos .d3{height:170px;margin:4px 0 0 auto}
+.pae .no .d3{height:104px;margin:2px 0 10px}
+.pae .no .lgs{margin-bottom:8px}
+.pae .cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pae .cmp li{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:start;background:#0a2a32;border-radius:22px;padding:24px}
+.pae .cmp .d3{width:110px;max-height:130px}
+.pae .cmp h4{font:650 20px Montserrat,sans-serif;margin:0}
+.pae .cmp+.fonte{margin-top:18px}
+.pae .cmp span{font-size:15px;color:#b9cbc9}
+.pae .cmp dl{margin:12px 0 0;display:grid;gap:10px}
+.pae .cmp dt{font-size:15px;font-weight:650;color:var(--areia)}
+.pae .cmp div+div dt{color:var(--lima)}
+.pae .cmp dd{margin:0;line-height:1.45}
+.pae .tit{display:flex;align-items:center;gap:20px;margin:56px 0 18px}
+.pae .tit .cur{margin:0}
+.pae .tit .fonte{margin:4px 0 0!important}
+.pae .tit .d3{height:92px;flex:none}
+.pae .grad+.tit{margin-top:0}
+.pae .fecho{position:relative;overflow:hidden}
+.pae .fecho small{max-width:62ch}
+.pae .fecho .tar{position:absolute;right:var(--m);bottom:170px;width:min(34vw,440px);animation:anda 5s cubic-bezier(.3,.6,.4,1) both paused}
+.pae .fecho.vi .tar{animation-play-state:running}
+@keyframes anda{0%{transform:translateX(70%)}20%{transform:translateX(50%) rotate(1.2deg)}40%{transform:translateX(32%) rotate(-1.2deg)}60%{transform:translateX(16%) rotate(1deg)}80%{transform:translateX(5%) rotate(-.8deg)}100%{transform:none}}
+.pae .parado .d3{animation-play-state:paused!important}
+@media(max-width:1000px){.pae .fecho .tar{position:static;width:min(70vw,360px);order:9;justify-self:end}
+}
+@media(max-width:600px){.pae .t-satelite .tx{padding-right:20px}
+.pae .t-satelite .sat{position:static;width:150px;margin:18px 0 0 20px}
+.pae .cmp{grid-template-columns:1fr}
+.pae .cmp li{grid-template-columns:76px 1fr;gap:14px;padding:18px}
+.pae .cmp .d3{width:76px}
+.pae .tit .d3{height:72px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 .pae *{animation:none!important;transition:none!important}
 .pae .corre{flex-wrap:wrap;width:auto}

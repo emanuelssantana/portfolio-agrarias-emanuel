@@ -1,7 +1,7 @@
 /* Barra: ampliação por distância adaptada de Magic UI Dock (MIT, (c) Magic UI) */
 (()=>{const RAIZ=document.currentScript.src.replace(/app\.js.*$/,''),E=document.querySelector('.pae'),$=s=>E.querySelector(s),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,nf=new Intl.NumberFormat('pt-BR',{maximumFractionDigits:0});
 const hora=()=>{$('#hora').textContent=new Intl.DateTimeFormat('pt-BR',{hour:'2-digit',minute:'2-digit',timeZone:'America/Porto_Velho'}).format(new Date())};hora();setInterval(hora,3e4);
-$('#parar').onclick=e=>{const off=$('.faixa').classList.toggle('off');e.target.textContent=off?'Continuar':'Pausar';e.target.setAttribute('aria-pressed',off)};
+$('#parar').onclick=e=>{const off=$('.faixa').classList.toggle('off');$('#conteudo').classList.toggle('parado',off);e.target.textContent=off?'Continuar':'Pausar';e.target.setAttribute('aria-pressed',off)};
 const dock=$('.dock');if(!calmo&&matchMedia('(hover:hover)').matches){dock.onmousemove=e=>dock.querySelectorAll('a').forEach(a=>{const r=a.getBoundingClientRect(),d=Math.abs(e.clientX-r.left-r.width/2);a.style.setProperty('--z',1+.45*Math.max(0,1-d/140))});dock.onmouseleave=()=>dock.querySelectorAll('a').forEach(a=>a.style.removeProperty('--z'))}
 const dl=$('#busca'),q=$('#q'),res=$('#res'),lim=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const itens=[...E.querySelectorAll('[data-q]')].map((el,i)=>{el.id||(el.id='i'+i);const t=el.querySelector('h3,b,dd')?.textContent||'';return{el,t,s:el.querySelector('p,ul,span,dt')?.textContent||'',b:lim(el.textContent)}});
@@ -13,8 +13,8 @@ const ver=(el,f)=>new IntersectionObserver(e=>f(e[0].isIntersecting),{threshold:
 const ciclo=(el,f,ms)=>{let t=0,vis=false,on=!calmo;const g=()=>{clearInterval(t);t=0;if(vis&&on)t=setInterval(f,ms)};ver(el,v=>{vis=v;g()});return v=>{on=v;g()}};
 const rod=document.querySelector('.acp-footer');if(rod)new IntersectionObserver(e=>dock.classList.toggle('some',e[0].isIntersecting)).observe(rod);
 const fs=[...E.querySelectorAll('.cr img')];let fi=0;fs[0].classList.add('on');ciclo($('.cr'),()=>{fs[fi].classList.remove('on');fi=(fi+1)%fs.length;fs[fi].classList.add('on')},4200);
-const mp=$('.mapa');ver(mp,v=>{if(v)mp.classList.add('vi')});if(calmo)mp.classList.add('vi');
-const vd=$('.vd'),abre=t=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${vd.dataset.v}?autoplay=1&rel=0&start=${t}`;f.title='Defesa do TCC de Emanuel Santana';f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;vd.firstElementChild.replaceWith(f)};
+const mp=$('.mapa');ver(mp,v=>{if(v)mp.classList.add('vi')});if(calmo)mp.classList.add('vi');const fe=$('.fecho');ver(fe,v=>{if(v)fe.classList.add('vi')});
+const vd=$('.vd'),abre=t=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${vd.dataset.v}?autoplay=1&rel=0&start=${t}${t<4300?'&end=4300':''}`;f.title='Defesa do TCC de Emanuel Santana';f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;vd.firstElementChild.replaceWith(f)};
 $('.vp').onclick=()=>abre(126);E.querySelectorAll('.ct button').forEach(b=>b.onclick=()=>abre(b.dataset.t));
 /* paisagens: anda sozinha e para quando a pessoa mexe */
 const ps=$('.ps');let pd=1,pare=0;ps.onpointerdown=ps.onwheel=ps.onfocusin=ps.onpointerenter=()=>{pare=Date.now()+6e3};ciclo(ps,()=>{if(Date.now()<pare)return;const m=ps.scrollWidth-ps.clientWidth;if(ps.scrollLeft>=m-2)pd=-1;if(ps.scrollLeft<=1)pd=1;ps.scrollLeft+=pd},30);
