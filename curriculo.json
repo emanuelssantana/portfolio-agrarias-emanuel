@@ -94,6 +94,28 @@
    ]
   },
   {
+   "nome": "Painel do Fogo na Amazônia",
+   "ano": "2026, protótipo",
+   "img": "proj-fogo",
+   "problema": "Os dados de fogo, vento e áreas protegidas ficam em sites separados.",
+   "fiz": "Juntei tudo em um mapa que lê os focos diários do INPE.",
+   "resultado": "Protótipo aberto, com modo simples e modo científico.",
+   "logos": [
+    "javascript",
+    "html5"
+   ],
+   "botoes": [
+    [
+     "Abrir o painel",
+     "https://emanuelssantana-painel-fogo-amazonia.static.hf.space/index.html"
+    ],
+    [
+     "Ver o código",
+     "https://github.com/emanuelssantana/painel-fogo-amazonia"
+    ]
+   ]
+  },
+  {
    "nome": "Viveiro Amor Verde",
    "ano": "UNIR",
    "img": "proj-viveiro",
@@ -201,7 +223,7 @@
    "texto": "Design, multimídia e programação para clientes de várias áreas, com apoio a engenheiros."
   },
   {
-   "logo": "UNIR",
+   "logo": "i-unir",
    "quando": "2017 a 2026",
    "nome": "Engenharia Florestal na UNIR",
    "texto": "Curso concluído em 2026. Colação de grau e diploma em tramitação."
@@ -220,7 +242,7 @@
    "logo": "i-senar",
    "quando": "Abr. e maio de 2025",
    "nome": "SENAR",
-   "texto": "Formação Metodológica para Instrutores: quatro cursos, 20 horas."
+   "texto": "Formação Metodológica para Instrutores, 20 horas: Sistema CNA/Senar/ICNA (4 h), Educação Profissional Rural (8 h), Promoção Social (3 h) e Metodologia de Ensino (5 h)."
   },
   {
    "logo": "i-reseba",
@@ -243,7 +265,7 @@
    ]
   },
   {
-   "logo": "UNIR",
+   "logo": "i-unir",
    "quando": "Dezembro de 2026",
    "nome": "TCC aprovado e publicado",
    "texto": "Bancos de areia do rio Guaporé, no repositório da UNIR.",
@@ -330,7 +352,8 @@
     "Os modelos venceram a repetição do valor anterior em séries preenchidas, mas pioraram só com dados reais.",
     "O modelo errou 5,61 hectares em média. Repetir o ano anterior errou 5,04."
    ]
-  ]
+  ],
+  "playlist": "PLJgd1EY_8gsk"
  },
  "habilidades": {
   "Satélite e clima": [
@@ -376,7 +399,7 @@
   ],
   [
    "Formação Metodológica para Instrutores",
-   "SENAR, 20 horas, 2025"
+   "SENAR, 2025, 20 horas. Quatro cursos: Sistema CNA/Senar/ICNA, Educação Profissional Rural, Promoção Social e Metodologia de Ensino"
   ],
   [
    "Excel com Inteligência Artificial",
@@ -599,5 +622,25 @@
    "florada",
    "Florada na mata ciliar"
   ]
- ]
+ ],
+ "porque": {
+  "Classificação dos solos": "Ajuda a explicar por que a imagem muda de cor de um solo para outro.",
+  "Fertilidade do solo": "Orienta o que corrigir antes de plantar e restaurar.",
+  "Manejo de solos florestais": "Mostra como evitar erosão, que leva terra para o rio.",
+  "Nutrição florestal": "Ajuda a entender falhas de crescimento vistas no índice de vegetação.",
+  "Dendrologia e dendrometria": "Identificar e medir a árvore em campo serve de verdade para conferir o satélite.",
+  "Inventário florestal": "A amostragem do inventário é a mesma lógica usada para validar um mapa.",
+  "Manejo de florestas nativas": "Dá as regras para acompanhar a exploração por imagem e em campo.",
+  "Silvicultura tropical": "Ajuda a acompanhar plantios e regeneração ao longo dos anos.",
+  "Fitossociologia": "Descreve a vegetação que o mapa mostra apenas como uma cor.",
+  "Sementes e viveiros": "Base do trabalho com a RESEBA e do projeto do viveiro.",
+  "Sistemas agroflorestais": "Combina produção e floresta em áreas que o mapa separa por uso da terra.",
+  "Recuperação de áreas degradadas": "Define onde restaurar e como medir se deu certo.",
+  "Extensão rural": "Ensina a explicar mapas e dados para quem vive no lugar.",
+  "Hidrologia": "Liga chuva e nível do rio ao tamanho das praias, a base do meu TCC.",
+  "Manejo de bacias hidrográficas": "Mostra como o uso da terra na bacia chega até o rio. Foi o tema do artigo.",
+  "Topografia I e II": "Dá precisão às medidas, aos perímetros e às coordenadas.",
+  "Legislação florestal": "Define APP, reserva legal e licença, que aparecem nas vistorias.",
+  "Avaliação e perícias florestais": "Ensina a registrar evidências que outra pessoa possa conferir."
+ }
 }
