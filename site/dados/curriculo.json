@@ -98,8 +98,8 @@
    "ano": "2026",
    "img": "proj-fogo",
    "problema": "Fogo e fumaça aparecem em tabelas e mapas difíceis de ler.",
-   "fiz": "Criei um mapa com as últimas 24 horas, 60 dias, a série desde 2003 e a comparação de dias com e sem fumaça.",
-   "resultado": "Sinais de atenção por município e uma explicação de como cada satélite enxerga o fogo.",
+   "fiz": "Criei um mapa ao vivo, que lê os satélites a cada 10 minutos, com 60 dias, série desde 2003 e comparação de fumaça.",
+   "resultado": "Avisos automáticos por município e uma explicação de como cada satélite enxerga o fogo.",
    "logos": [
     "javascript",
     "html5"
@@ -263,17 +263,17 @@
   {
    "logo": "i-unir",
    "quando": "Dezembro de 2026",
-   "nome": "TCC aprovado e publicado",
+   "nome": "Pesquisa publicada pela UNIR",
    "texto": "Bancos de areia do rio Guaporé, no repositório da UNIR.",
    "botao": [
-    "Ler o TCC",
+    "Ler a pesquisa",
     "https://ri.unir.br/handle/123456789/7525"
    ]
   }
  ],
  "tcc": {
   "titulo": "O rio Guaporé visto do espaço",
-  "texto": "O TCC relaciona o tamanho das praias ao nível do rio e ao clima e desenha cenários para 2027 a 2030.",
+  "texto": "A pesquisa relaciona o tamanho das praias ao nível do rio e ao clima e desenha cenários para 2027 a 2030.",
   "riunir": "https://ri.unir.br/handle/123456789/7525",
   "mapa": "https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/observado-2022-2026.html",
   "cenarios": "https://agenciacriativoprime.com.br/engenhariaflorestal/praias-guapore-geoai/projecao-2027-2030.html",
@@ -633,7 +633,7 @@
   "Sistemas agroflorestais": "Combina produção e floresta em áreas que o mapa separa por uso da terra.",
   "Recuperação de áreas degradadas": "Define onde restaurar e como medir se deu certo.",
   "Extensão rural": "Ensina a explicar mapas e dados para quem vive no lugar.",
-  "Hidrologia": "Liga chuva e nível do rio ao tamanho das praias, a base do meu TCC.",
+  "Hidrologia": "Liga chuva e nível do rio ao tamanho das praias, a base da minha pesquisa no Guaporé.",
   "Manejo de bacias hidrográficas": "Mostra como o uso da terra na bacia chega até o rio. Foi o tema do artigo.",
   "Topografia I e II": "Dá precisão às medidas, aos perímetros e às coordenadas.",
   "Legislação florestal": "Define APP, reserva legal e licença, que aparecem nas vistorias.",
