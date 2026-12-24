@@ -10,7 +10,7 @@ def d3(n,c='',k=0):
 br=lambda v:f'{v:,.0f}'.replace(',','.')
 ext='target="_blank" rel="noopener"'
 mx=max(a for _,a in D['resumo'])
-bar=lambda: '<ol class="barras">'+''.join(f'<li style="--v:{a/mx:.3f}"><b>{br(a)}</b><i></i><span>{y}</span></li>' for y,(n,a) in zip(D['anos'],D['resumo']))+'</ol><p class="fonte">Hectares de praia por ano. Fonte: base do painel do TCC, 2026.</p>'
+bar=lambda: '<ol class="barras">'+''.join(f'<li style="--v:{a/mx:.3f}"><b>{br(a)}</b><i></i><span>{y}</span></li>' for y,(n,a) in zip(D['anos'],D['resumo']))+'</ol><p class="fonte">Hectares de praia por ano. Fonte: base do painel Guaporé GeoAI, 2026.</p>'
 def bento(a):
     m=img(a['img'],a['alt']) if 'img' in a else bar() if a.get('grafico') else d3({'mapas':'camadas','modelos':'modelo'}[a['id']],'',1)
     return f'<article class="tile t-{a["id"]}" data-q><div class="tx"><h3>{e(a["nome"])}</h3><p>{e(a["texto"])}</p></div>{d3("satelite","sat") if a["id"]=="satelite" else ""}<div class="md">{m}</div></article>'
@@ -40,7 +40,7 @@ mapa3='<svg viewBox="-40 55 900 600" role="img" aria-label="Mapa de Rondônia em
 def corredor():
     M=12415;o=''.join(f'<li class="me" style="--v:{v/M:.4f}"><b>{br(v)}</b><i></i><span>{y}</span></li>' for y,v in D['medido'])
     c=''.join(f'<li class="ce" style="--v:{v/M:.4f};--a:{a/M:.4f};--z:{z/M:.4f}"><b>{br(v)}</b><i></i><u></u><span>{2027+k}</span></li>' for k,(v,a,z) in enumerate(D['cenarios']['Neutro']))
-    return f'<div class="cor"><div class="cg"><p class="cl me">Medido até outubro de 2026</p><p class="cl ce">Cenário depois de 2026</p><ol class="cb">{o}{c}</ol></div><div class="cs" role="group" aria-label="Cenário">'+''.join(f'<button type="button" aria-pressed="{"true" if k==0 else "false"}">{e(n)}</button>' for k,n in enumerate(D['cenarios']))+'</div><p class="fonte">Hectares de areia somados nos oito setores do rio. É outra escala, diferente da soma praia a praia mostrada em “O que eu faço”. 2024 pode ter sobreposição entre setores. O traço vertical mostra a faixa de P10 a P90. Fonte: TCC, tabelas 10 e 18.</p></div>'
+    return f'<div class="cor"><div class="cg"><p class="cl me">Medido até outubro de 2026</p><p class="cl ce">Cenário depois de 2026</p><ol class="cb">{o}{c}</ol></div><div class="cs" role="group" aria-label="Cenário">'+''.join(f'<button type="button" aria-pressed="{"true" if k==0 else "false"}">{e(n)}</button>' for k,n in enumerate(D['cenarios']))+'</div><p class="fonte">Hectares de areia somados nos oito setores do rio. É outra escala, diferente da soma praia a praia mostrada em “O que eu faço”. 2024 pode ter sobreposição entre setores. O traço vertical mostra a faixa de P10 a P90. Fonte: monografia, UNIR, 2026, tabelas 10 e 18.</p></div>'
 seta=lambda c='':f'<span class="st {c}" aria-hidden="true"></span>'
 N3=['satelite','clima','rio','modelo','validacao','cenarios','painel']
 def no(n,t,x,l): return f'<div class="no">{d3(N3[n-1],"",n)}{"<div class=\"lgs\">"+"".join(map(lg,l))+"</div>" if l else ""}<h4>{e(t)}</h4><p>{e(x)}</p></div>'
