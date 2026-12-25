@@ -25,8 +25,8 @@ $pae_meta = preg_replace('/<title>.*?<\/title>|<link rel="icon"[^>]*>/s', '', $p
 <body <?php body_class('pae-pagina'); ?>>
 <?php wp_body_open(); ?>
 <main class="pae" id="pae"><?php echo $pae_trecho('<!--PAE--><div class="pae">', '</div><!--/PAE-->'); // phpcs:ignore -- HTML próprio do plugin. ?></main>
-<script src="<?php echo esc_url($pae_base . 'app.js?v=' . $pae_v); ?>"></script>
 <?php require_once __DIR__ . '/rodape.php'; echo ems_rodape(plugins_url('', __FILE__) . '/', $pae_v); // phpcs:ignore ?>
+<script src="<?php echo esc_url($pae_base . 'app.js?v=' . $pae_v); ?>"></script>
 <?php wp_footer(); ?>
 </body>
 </html>
