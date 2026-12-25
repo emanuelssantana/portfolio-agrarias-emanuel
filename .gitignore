@@ -1,3 +1,5 @@
 cv/
 __pycache__/
 site/_*.html
+tartaruga3d/*.blend*
+capas/entradas/

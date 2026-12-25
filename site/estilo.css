@@ -130,7 +130,7 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .pae .cb b{font-weight:650;position:relative}
 .pae .cb .ce b{background:#0a2a32;padding:0 5px;border-radius:5px;z-index:1}
 .pae .cs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 12px}
-.pae .cor .fonte{max-width:88ch}
+.pae .cor .fonte{max-width:100ch;text-wrap:pretty}
 .pae .cor.zero{--g:0}
 .pae .pn{display:grid;grid-template-columns:8fr 5fr;gap:clamp(20px,3vw,44px);align-items:center}
 .pae .pc1{border-radius:22px;overflow:hidden;background:#f5f0e8}
@@ -161,11 +161,6 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .pae .cr img+img{position:absolute;inset:0 0 auto;opacity:0}
 .pae .cr img{transition:opacity .9s}
 .pae .cr img.on{opacity:1}
-.pae .ps{overflow-x:auto;margin:18px calc(var(--m)*-1) 0;padding:0 var(--m) 14px;scrollbar-width:thin}
-.pae .pr{display:flex;gap:16px;width:max-content}
-.pae .pr figure{margin:0}
-.pae .pr img{height:300px;width:auto;border-radius:18px}
-.pae .pr figcaption{font-size:15px;margin-top:8px}
 .pae .cp{display:grid;grid-template-columns:7fr 6fr;gap:clamp(28px,5vw,72px);align-items:start}
 .pae .cp figure{margin:0;position:sticky;top:92px}
 .pae .cp img{width:100%;border-radius:22px}
@@ -279,7 +274,6 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .pae .cb li{font-size:12px}
 .pae .cb b{font-size:11.5px}
 .pae .cl{font-size:14px}
-.pae .pr img{height:230px}
 .pae .bt,.pae .bt2{padding:0 18px}
 }
 .pae .d3,.pae .tile .d3{width:auto;height:auto;max-width:100%;object-fit:contain;display:block;animation:boia 6s ease-in-out calc(var(--d,0)*-1.1s) infinite alternate}
@@ -306,10 +300,8 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .pae .grad+.tit{margin-top:0}
 .pae .fecho{position:relative;overflow:hidden}
 .pae .fecho small{max-width:62ch}
-.pae .fecho .tar{position:absolute;right:var(--m);bottom:170px;width:min(34vw,440px);animation:anda 5s cubic-bezier(.3,.6,.4,1) both paused}
-.pae .fecho.vi .tar{animation-play-state:running}
-@keyframes anda{0%{transform:translateX(70%)}20%{transform:translateX(50%) rotate(1.2deg)}40%{transform:translateX(32%) rotate(-1.2deg)}60%{transform:translateX(16%) rotate(1deg)}80%{transform:translateX(5%) rotate(-.8deg)}100%{transform:none}}
-.pae .parado .d3{animation-play-state:paused!important}
+.pae .fecho .tar{position:absolute;right:var(--m);bottom:170px;width:min(32vw,430px)}
+.pae .parado .an *,.pae .parado .d3{animation-play-state:paused!important}
 @media(max-width:1000px){.pae .fecho .tar{position:static;width:min(70vw,360px);order:9;justify-self:end}
 }
 @media(max-width:600px){.pae .t-satelite .tx{padding-right:20px}
@@ -400,6 +392,238 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .pae .no>*{grid-column:2}
 .pae .no .d3{grid-column:1;grid-row:1/9;height:auto;width:84px;align-self:center}
 .pae .no h4{margin-top:0}
+}
+.pae .an{--c1:var(--mata);--c2:var(--lima);--c3:#d3e4d2;--c4:var(--brasa);display:block;width:44px;height:44px;flex:none;overflow:visible;fill:none;stroke:var(--c1);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.pae .noite .an{--c1:var(--areia);--c3:#24525c;--c4:var(--lima)}
+.pae .an .k1{fill:var(--c1)}
+.pae .an .k2{fill:var(--c2)}
+.pae .an .kk{fill:var(--c3)}
+.pae .an .k3{fill:var(--c3);stroke:none}
+.pae .an .t2{stroke:var(--c4)}
+.pae .an .meio{fill:var(--c2);fill-opacity:.6}
+.pae .an .areia{fill:#ecd29b}
+.pae .an .brasa{fill:#d9582a;stroke:none}
+.pae .an path.xfo.brasa{stroke:var(--c1)}
+.pae .an .xfo.areia{stroke:none}
+.pae .an .brasaT{stroke:#c8481c}
+.pae .an .verde{fill:#5f9e3d;stroke:none}
+.pae .an .claro{stroke:#f5f0e8}
+.pae .an .agua{stroke:#4f9dac}
+.pae .an .agua2{fill:#2f8ea3;stroke:none}
+.pae .an .terra1{fill:#5a4030;stroke:none}
+.pae .an .terra2{fill:#a8743c;stroke:none}
+.pae .an .terra3{fill:#dcb27a;stroke:none}
+.pae .an .trilho{stroke:var(--c3)}
+.pae .an .feixe{fill-opacity:.5;stroke:none}
+.pae .an .cheio{fill:#8fb8a4}
+.pae .noite .an .n0{stroke:none}
+.pae .an *{transform-box:fill-box;transform-origin:50% 50%}
+.pae .an [transform]{transform-box:view-box;transform-origin:0 0}
+.pae .an .az{stroke:#2a7f92}
+.pae .an .esc{stroke:#0c755f}
+.pae .noite .an .az{stroke:#6fb9c7}
+.pae .cs .an .az{stroke:#2a7f92!important}
+.pae .an [class*=x],.pae .an .peao,.pae .an .fita,.pae .an .trena,.pae .an .toraE,.pae .an .toraD,.pae .an .pt,.pae .an .casco,.pae .an .iou,.pae .an .arco,.pae .an .mare,.pae .an .eco,.pae .an .salto,.pae .an .barr path,.pae .an .pinca,.pae .an .lupa,.pae .an .cartao,.pae .an .carta,.pae .an .rabo,.pae .an .passa,.pae .an .salta,.pae .an .pulso{animation:6s ease-in-out calc(var(--w,0s) - var(--i,0)*.9s) infinite}
+.pae .an.fo *,.pae .fo>*{animation-play-state:paused!important}
+.pae .an .xtr{stroke-dasharray:1 1.2;animation-name:tra;animation-duration:7s}
+@keyframes tra{0%,62%{stroke-dashoffset:0}76%{stroke-dashoffset:-1.1}76.1%{stroke-dashoffset:1.1}96%,100%{stroke-dashoffset:0}}
+.pae .an .xba{transform-origin:50% 100%;animation-name:bal;animation-duration:4.4s}
+@keyframes bal{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3.5deg)}}
+.pae .an .xpu{animation-name:pul;animation-duration:3.6s}
+@keyframes pul{0%,60%,100%{transform:none}78%{transform:scale(1.18)}}
+.pae .an .xpk{animation-name:pis;animation-duration:4.8s}
+@keyframes pis{0%,55%,100%{opacity:1}68%,78%{opacity:.15}}
+.pae .an .xgr{transform-origin:50% 100%;animation-name:cre}
+@keyframes cre{0%,68%,100%{transform:none}80%{transform:scaleY(.25)}}
+.pae .an .xgx{transform-origin:0 50%;animation-name:crx}
+@keyframes crx{0%,68%,100%{transform:none}80%{transform:scaleX(.08)}}
+.pae .an .xgo{animation-name:got;animation-duration:2.8s}
+@keyframes got{0%{transform:translateY(-5px);opacity:0}14%,72%{transform:none;opacity:1}92%,100%{transform:translateY(5px);opacity:0}}
+.pae .an .xra{animation-name:ond;animation-duration:3s;animation-timing-function:ease-out}
+@keyframes ond{0%{transform:scale(.3);opacity:1}80%,100%{transform:scale(1.35);opacity:0}}
+.pae .an .xvx{animation-name:vax;animation-duration:3.4s}
+@keyframes vax{0%,100%{transform:translateX(-1.5px)}50%{transform:translateX(2px)}}
+.pae .an .xvy{animation-name:vay;animation-duration:4s}
+@keyframes vay{0%,100%{transform:none}50%{transform:translateY(-3px)}}
+.pae .an .xfl{stroke-dasharray:4 5;animation:cor9 1.4s linear infinite}
+@keyframes cor9{to{stroke-dashoffset:-9}}
+.pae .an .rastro{animation-direction:normal;stroke-dasharray:3 6}
+.pae .an .xgi{animation:gir 22s linear infinite}
+@keyframes gir{to{transform:rotate(360deg)}}
+.pae .an .xfo{transform-origin:50% 100%;animation-name:fog;animation-duration:1.7s}
+@keyframes fog{0%,100%{transform:none}30%{transform:scale(.95,1.06) skewX(-2deg)}65%{transform:scale(1.04,.95) skewX(2deg)}}
+.pae .an .xsob{animation-name:sob;animation-duration:3s}
+@keyframes sob{0%,100%{transform:none;opacity:1}70%{transform:translateY(-12px);opacity:0}71%{transform:translateY(7px);opacity:0}}
+.pae .an .xhop{animation-name:hop;animation-duration:4.5s}
+@keyframes hop{0%,70%,100%{transform:none}80%{transform:translateY(-4px)}90%{transform:translateY(1px)}}
+.pae .an .fita,.pae .an .trena{animation-duration:7s;animation-delay:0s}
+.pae .an .fita{transform-origin:0 50%;animation-name:fit}
+@keyframes fit{0%,55%,100%{transform:none}72%,80%{transform:scaleX(.16)}}
+.pae .an .trena{animation-name:tre}
+@keyframes tre{0%,55%,100%{transform:none}72%,80%{transform:translateX(-18.500px) rotate(-200deg)}}
+.pae .an .toraE,.pae .an .toraD{animation-duration:5s;animation-delay:0s}
+.pae .an .toraE{animation-name:tre1}
+.pae .an .toraD{animation-name:tre2}
+@keyframes tre1{0%,55%,100%{transform:none}75%{transform:translateX(3.500px)}}
+@keyframes tre2{0%,55%,100%{transform:none}75%{transform:translateX(-3.500px)}}
+.pae .an .pt{transform-origin:50% 0;animation-duration:1.5s;animation-delay:0s}
+.pae .an .pt.a{animation-name:pea}
+.pae .an .pt.b{animation-name:peb}
+@keyframes pea{0%,100%{transform:rotate(20deg)}50%{transform:rotate(-20deg)}}
+@keyframes peb{0%,100%{transform:rotate(-20deg)}50%{transform:rotate(20deg)}}
+.pae .an .casco{animation-name:cas;animation-duration:.75s;animation-delay:0s}
+@keyframes cas{50%{transform:translateY(-1.200px)}}
+.pae .an .peao{animation-name:peo;animation-duration:8s}
+@keyframes peo{0%,45%,100%{transform:none}50%{transform:none;opacity:0}52%{transform:translate(-27px,20px);opacity:0}56%{transform:translate(-27px,20px);opacity:1}66%{transform:translate(-6px,20px)}76%{transform:translate(-10px,6px)}86%{transform:translate(-22px,3px)}94%{transform:translate(-10px,-2px)}}
+.pae .an .iou{animation-name:iou}
+@keyframes iou{0%,60%,100%{transform:none}78%{transform:translateX(9px)}}
+.pae .an .arco{transform-box:view-box;animation-name:arc;animation-duration:8s}
+@keyframes arc{0%,65%{stroke-dashoffset:0}78%{stroke-dashoffset:95.2}96%,100%{stroke-dashoffset:0}}
+.pae .an .mare{animation-name:mar;animation-duration:7s}
+@keyframes mar{0%,100%{transform:none}50%{transform:translate(9px,-13px)}}
+.pae .an .eco{animation-name:eco;animation-duration:2.4s}
+@keyframes eco{0%,100%{opacity:1}50%{opacity:.12}}
+.pae .an .salto{animation:sal 9s steps(1) infinite}
+@keyframes sal{0%,40%{transform:none}48%{transform:translate(12.600px,0)}56%{transform:translate(12.600px,12.600px)}64%{transform:translate(0,12.600px)}72%{transform:translate(-12.600px,12.600px)}80%{transform:translate(-12.600px,0)}88%{transform:translate(-12.600px,-12.600px)}94%{transform:translate(0,-12.600px)}}
+.pae .an .barr path{animation-name:bar;animation-duration:2.6s}
+@keyframes bar{50%{transform:scaleY(.5)}}
+.pae .an .pinca{animation-name:pin}
+@keyframes pin{0%,60%,100%{transform:none}80%{transform:scaleX(1.13)}}
+.pae .an .lupa{animation-name:lup}
+@keyframes lup{0%,50%,100%{transform:none}65%{transform:translate(-9px,-10px)}82%{transform:translate(-8px,2px)}}
+.pae .an .cartao{animation-name:cat;animation-duration:8s}
+@keyframes cat{0%,40%{transform:none}48%{transform:translate(0,-2px) rotate(3deg)}56%,60%{transform:translate(0,12px)}72%,100%{transform:none}}
+.pae .an .carta{animation-name:car}
+@keyframes car{0%,60%,100%{transform:none}80%{transform:translateY(9px)}}
+.pae .an .frente{fill:#fffdf8}
+.pae .an .rabo{transform-origin:100% 50%;animation-name:rab;animation-duration:3s}
+@keyframes rab{0%,60%,100%{transform:none}70%,90%{transform:rotate(14deg)}80%{transform:rotate(-10deg)}}
+.pae .ce2{position:relative;overflow:hidden}
+.pae .an.ve{position:absolute;inset:0;width:100%;height:100%;stroke-width:0}
+.pae .ve text{font-family:Inter,sans-serif;stroke:none}
+.pae .an .passa{transform-box:view-box;animation:pas 6s linear infinite}
+@keyframes pas{from{transform:translateX(-4px)}to{transform:translateX(31px)}}
+.pae .an .salta{transform-box:view-box;animation:slt 7.200s steps(1) infinite}
+@keyframes slt{0%{transform:translate(-9px,-3px)}14%{transform:translate(-3px,-3px)}28%{transform:translate(3px,-3px)}42%{transform:translate(9px,3px)}57%{transform:none}71%{transform:translate(-6px,3px)}85%{transform:translate(-9px,6px)}}
+.pae .an .pulso{transform-box:view-box;animation:pls 3.200s linear infinite}
+@keyframes pls{0%{transform:translateY(-6px);opacity:0}15%{opacity:1}85%{opacity:.8}100%{transform:translateY(12px);opacity:0}}
+.pae .s-s2 .cena>path,.pae .s-l8 .cena>path{animation:nuv 14s ease-in-out infinite alternate}
+@keyframes nuv{from{transform:translateX(1.500px)}to{transform:translateX(-7px)}}
+.pae .cena.em rect{transform-box:fill-box;transform-origin:50% 50%;animation:bar 3.200s ease-in-out infinite}
+.pae .cena.em rect:nth-child(3n){animation-delay:-1s}
+.pae .cena.em rect:nth-child(4n+1){animation-delay:-1.700s}
+.pae .cena.em rect:nth-child(5n+2){animation-delay:-2.400s}
+.pae .cena.em rect:nth-child(7n){animation-delay:-.5s}
+.pae .sx h4{display:flex;align-items:center;gap:12px}
+.pae .sx h4 b{font-weight:inherit}
+.pae .sx h4 .an{width:42px;height:42px}
+.pae .cl5>li{display:grid;grid-template-columns:104px 1fr;gap:20px;align-items:center}
+.pae .cl5 .an{width:104px;height:78px}
+.pae .cl5 h3{font-weight:700}
+.pae .pb h3{display:flex;align-items:center;gap:12px;font-weight:800;line-height:1.14}
+.pae .pb h3 .an{width:48px;height:48px}
+.pae .pb .ano{margin-top:6px}
+.pae .num dd{display:grid;gap:12px}
+.pae .num .an{width:68px;height:68px}
+.pae .nu{font-variant-numeric:tabular-nums;white-space:nowrap}
+.pae .ca{display:flex;align-items:center;gap:16px}
+.pae .ca .an{width:64px;height:64px}
+.pae .hab h3{display:flex;align-items:center;gap:12px;min-height:52px}
+.pae .ha h3 .an{width:42px;height:42px}
+.pae .ha li{display:flex;align-items:center;gap:12px;padding:6px 0}
+.pae .ha li .an{width:32px;height:32px;stroke-width:3}
+.pae .cursos li{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:center}
+.pae .cursos .an{width:52px;height:52px}
+.pae .cursos li div{display:grid}
+.pae .pi{position:relative;overflow:hidden;background:var(--rio)}
+.pae .pi video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
+.pae .pi video.toca{opacity:1}
+.pae .pb{position:relative;margin-top:-13px;background:#fffdf8;border-radius:14px 14px 0 0}
+.pae .cg{padding-bottom:66px}
+.pae .cs{position:relative;margin:-40px clamp(10px,2.6vw,34px) 18px;background:var(--papel);color:var(--txt);border-radius:20px;padding:16px 18px 18px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;box-shadow:0 14px 34px #0006}
+.pae .cs p{grid-column:1/-1;font:650 17px Montserrat,sans-serif}
+.pae .cs button{display:flex;align-items:center;gap:12px;min-height:64px;padding:8px 14px;border-radius:14px;border-color:#0b232940;color:var(--txt);text-align:left;line-height:1.25}
+.pae .cs button:hover{background:#0b232912}
+.pae .cs .an{--c1:var(--mata);--c3:#d3e4d2;--c4:var(--brasa)}
+.pae .cs button:focus-visible{outline-color:var(--brasa)!important}
+.pae .cor.zero u{opacity:0}
+.pae .eg ul{display:flex;gap:8px;height:clamp(340px,36vw,520px);margin-top:18px}
+.pae .eg li{flex:1 1 0;min-width:0;transition:flex-grow .9s cubic-bezier(.25,.9,.25,1)}
+.pae .eg li.on{flex-grow:9}
+.pae .eg li button{position:relative;display:block;width:100%;height:100%;padding:0;border:0;border-radius:18px;overflow:hidden;background:var(--rio);cursor:pointer;color:#fff;font:650 16px Montserrat,sans-serif}
+.pae .eg img{width:100%;height:100%;object-fit:cover;transition:filter .7s}
+.pae .eg li:not(.on) img{filter:brightness(.88)}
+.pae .eg li:not(.on) button:hover img{filter:none}
+.pae .eg li button::before{content:"";position:absolute;z-index:1;inset:35% 0 0;background:linear-gradient(transparent,#04171ce0)}
+.pae .eg li button span{position:absolute;z-index:2;left:50%;bottom:18px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);white-space:nowrap}
+.pae .eg li:not(.on) button::before{inset:0;background:linear-gradient(#04171c26,#04171ce6)}
+.pae .eg li.on button span{left:22px;right:22px;bottom:20px;writing-mode:horizontal-tb;transform:none;text-align:left;font-size:22px;animation:leg .7s .25s both}
+@keyframes leg{from{opacity:0;transform:translateY(12px)}}
+.pae .eg li.on button::after{content:"";position:absolute;z-index:2;left:0;bottom:0;height:4px;width:100%;background:var(--lima);transform:scaleX(var(--pg,0));transform-origin:0 50%}
+.pae .eg.quieta li.on button::after{display:none}
+.pae .egp{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:10px;padding:0 6px;border:0;background:none;color:#40595d;font:600 15px Inter,sans-serif;cursor:pointer}
+.pae .egp:hover{color:var(--txt);text-decoration:underline}
+.pae .egp .ic{width:18px;height:18px}
+.pae .egp .ic+.ic,.pae .quieta .egp .ic{display:none}
+.pae .quieta .egp .ic+.ic{display:block}
+.pae #conteudo:not(.js) .egp{display:none}
+.pae .fim{display:grid;grid-template-columns:repeat(3,max-content);gap:12px;max-width:100%}
+.pae .fim .lk{display:flex;align-items:center;gap:14px;min-height:68px;padding:10px 22px 10px 12px;border-radius:18px;background:#fffaf0;text-decoration:none;transition:transform .2s}
+.pae .fim .lk:hover{transform:translateY(-3px)}
+.pae .fim .lk:hover span{text-decoration:underline}
+.pae .fim .an{width:46px;height:46px}
+.pae .fim .pri{background:var(--rio);color:#fff}
+.pae .fim .pri .an{--c1:var(--areia);--c3:#24525c}
+.pae .fim .pri .frente{fill:#0f3540}
+.pae .fecho .tar img{width:100%}
+.pae #conteudo.js~.fecho .tar{transform:translateX(130%)}
+.pae #conteudo.js~.fecho.vi .tar{transform:none;transition:transform 7s cubic-bezier(.2,.5,.4,1)}
+.pae .tar .viva{animation:none}
+.pae .espera{opacity:0}
+.pae .entra{transition:opacity .7s,transform .95s cubic-bezier(.2,.8,.2,1),clip-path 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--n,0)*.11s)}
+.pae .espera.dobra{transform:perspective(1300px) rotateX(-62deg);transform-origin:50% 0}
+.pae .entra.dobra{transform-origin:50% 0}
+.pae .espera.sobe{transform:translateY(64px)}
+.pae .espera.lado{transform:translateX(-46px)}
+.pae .espera.corte{opacity:1;clip-path:inset(0 100% -12% 0)}
+.pae .entra.corte{clip-path:inset(0 0 -12% 0)}
+.pae .espera.abre{opacity:1;clip-path:inset(0 48% 0 48% round 18px)}
+.pae .entra.abre{clip-path:inset(0 0 0 0 round 18px)}
+.pae .t-satelite .barras.zero i{transform:scaleY(0)}
+.pae .barras i{transform-origin:50% 100%;transition:transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--n,0)*.07s)}
+@media(max-width:1000px){.pae .fim{grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+.pae .cs{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){.pae .cl5>li{grid-template-columns:84px 1fr;gap:16px}
+.pae .cl5 .an{width:84px;height:63px}
+.pae .pb h3{font-size:21px}
+.pae .num{gap:26px 18px}
+.pae .num .an{width:56px;height:56px}
+.pae .num dd{font-size:24px}
+.pae .cb{margin-top:8px}
+.pae .ca{align-items:flex-start;gap:12px}
+.pae .ca .an{width:52px;height:52px}
+.pae .cs{padding:14px 12px}
+.pae .cs button{padding:8px 10px;gap:9px;font-size:14px;min-height:60px}
+.pae .cs .an{width:36px;height:36px}
+.pae .cg{padding-bottom:58px}
+.pae .eg{margin:0 calc(var(--m)*-1)}
+.pae .eg ul{height:330px;overflow-x:auto;scrollbar-width:none;padding:0 var(--m)}
+.pae .eg ul::-webkit-scrollbar{display:none}
+.pae .eg li,.pae .eg li.on{flex:0 0 74px;transition:flex-basis .8s cubic-bezier(.25,.9,.25,1)}
+.pae .eg li.on{flex-basis:70vw}
+.pae .eg li.on button span{font-size:19px;left:16px;right:16px;white-space:normal}
+.pae .egp{margin-left:var(--m)}
+.pae .fim .lk{padding:9px 12px 9px 9px;gap:10px;font-size:15.500px;min-height:62px}
+.pae .fim .an{width:38px;height:38px}
+.pae .fim .pri{grid-column:1/-1}
+.pae .fim .lk:nth-child(2){grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){.pae #conteudo.js~.fecho .tar{transform:none}
+.pae .egp{display:none}
+.pae .an .xra,.pae .an .pulso,.pae .an .passa,.pae .ve .salta{opacity:.7}
+}
+@media print{.pae .espera{opacity:1!important;transform:none!important;clip-path:none!important}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 .pae *{animation:none!important;transition:none!important}

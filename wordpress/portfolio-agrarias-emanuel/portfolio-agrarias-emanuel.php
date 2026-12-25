@@ -2,13 +2,13 @@
 /**
  * Plugin Name: Portfólio Agrárias - Emanuel Santana
  * Description: Portfólio em /portfolios/engenheiroflorestalemanueljosenerisantana/, com o cabeçalho e o rodapé do site. Não altera tema nem outras páginas. Para tirar do ar, desative o plugin.
- * Version: 1.8.0
+ * Version: 2.0.0
  * Requires PHP: 7.4
  * Author: Emanuel Santana
  */
 if (!defined('ABSPATH')) { exit; }
 
-const PAE_VERSAO = '1.8.0';
+const PAE_VERSAO = '2.0.0';
 const PAE_SLUG = 'engenheiroflorestalemanueljosenerisantana';
 const PAE_ANTIGO = 'emanuel-santana';
 const PAE_TITULO = 'Emanuel Santana: engenharia florestal com satélite, mapas e dados';
@@ -27,7 +27,7 @@ function pae_conteudo() {
     $c = pae_dados();
     $h = '<p>' . esc_html($c['intro'] ?? '') . ' ' . esc_html($c['situacao'] ?? '') . '</p><h2>Projetos</h2><ul>';
     foreach (($c['projetos'] ?? array()) as $p) { $h .= '<li><strong>' . esc_html($p['nome']) . ':</strong> ' . esc_html($p['fiz'] . ' ' . $p['resultado']) . '</li>'; }
-    $h .= '</ul><h2>TCC</h2><p><a href="' . esc_url($c['tcc']['riunir'] ?? '') . '">TCC no repositório da UNIR</a></p>';
+    $h .= '</ul><h2>Pesquisa</h2><p><a href="' . esc_url($c['tcc']['riunir'] ?? '') . '">Pesquisa no repositório da UNIR</a></p>';
     return $h;
 }
 

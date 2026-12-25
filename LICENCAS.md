@@ -30,3 +30,7 @@ SOFTWARE.
 - **Logos do SENAR, da SEDAM/RO, da Ecoporé e da RESEBA**: usadas só para identificar onde a experiência ocorreu. Não indicam apoio dessas instituições.
 - **Fotos**: Emanuel Santana.
 - **Ilustrações 3D** (`site/img/d-*.webp`): geradas com IA na Magnific, modelo Seedream 4.5, em 23/12/2026. São ilustrações, não registros de campo.
+- **Galeria de paisagens**: ideia inspirada na Elastic Gallery, de Daiwiik Harihar (21st.dev, @daiwiikharihar). Refeita do zero em HTML, CSS e JavaScript, sem copiar o código original.
+- **Desenhos animados** (`icones/animados.json`, `icones/orcid.svg`, `icones/lattes.svg`): próprios. As marcas pertencem aos seus donos.
+- **Tartaruga 3D** (`site/img/tartaruga*.webp`, `tartaruga3d/`): modelada em Blender para este portfólio, a partir de fotos de Emanuel Santana.
+- **Capas em vídeo** (`site/img/capa-*.mp4`): próprias. Focos de calor da capa do mapa de fogo: Programa Queimadas, INPE, CC BY-SA 4.0. Arte da trilha: jogo da RESEBA.

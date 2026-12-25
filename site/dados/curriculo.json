@@ -18,7 +18,7 @@
    "inventário florestal, vistoria ambiental, viveiro e sementes nativas"
   ]
  ],
- "situacao": "Colação de grau e diploma em tramitação.",
+ "situacao": "",
  "links": {
   "Lattes": "https://lattes.cnpq.br/7449308433477418",
   "LinkedIn": "https://www.linkedin.com/in/emanuelnsantana",
@@ -94,6 +94,7 @@
    "nome": "Guaporé GeoAI Hub",
    "ano": "2026",
    "img": "proj-guapore",
+   "capa": "guapore",
    "problema": "As praias do Guaporé mudam de tamanho a cada seca e cheia.",
    "fiz": "Medi as praias por satélite e relacionei com o nível do rio e o clima.",
    "resultado": "1.234 praias em um mapa aberto, com cenários até 2030.",
@@ -118,6 +119,7 @@
    "nome": "Mapa de fogo do Norte do Brasil",
    "ano": "2026",
    "img": "proj-fogo",
+   "capa": "fogo",
    "problema": "Fogo e fumaça aparecem em tabelas e mapas difíceis de ler.",
    "fiz": "Criei um mapa ao vivo, que lê os focos do INPE a cada 10 minutos, com 60 dias, série desde 2003 e comparação de fumaça.",
    "resultado": "Avisos automáticos por município e uma explicação de como cada satélite enxerga o fogo.",
@@ -129,10 +131,6 @@
     [
      "Abrir o mapa de fogo",
      "https://agenciacriativoprime.com.br/engenhariaflorestal/mapadefogonortebrasil/"
-    ],
-    [
-     "Ver no Earth Engine",
-     "https://focus-tree-470803-g8.projects.earthengine.app/view/fogo-e-fumaca-norte"
     ]
    ]
   },
@@ -140,6 +138,7 @@
    "nome": "Viveiro Amor Verde",
    "ano": "UNIR",
    "img": "proj-viveiro",
+   "capa": "viveiro",
    "problema": "Planejar um viveiro florestal antes de construir.",
    "fiz": "Modelei a estrutura em 3D.",
    "resultado": "Vídeo que percorre o projeto.",
@@ -157,6 +156,7 @@
    "nome": "Revitalização da Praça dos Imigrantes",
    "ano": "UNIR",
    "img": "proj-praca",
+   "capa": "praca",
    "problema": "Dar novo uso a uma praça de Rolim de Moura.",
    "fiz": "Fiz levantamento no local, paisagismo e modelo 3D.",
    "resultado": "Proposta apresentada em vídeo.",
@@ -174,6 +174,7 @@
    "nome": "Microbacia do rio Lagarto",
    "ano": "2024",
    "img": "proj-artigo",
+   "capa": "artigo",
    "problema": "Conhecer o relevo e a drenagem para planejar o uso da microbacia.",
    "fiz": "Fui coautor, em equipe com o professor Jhony Vendruscolo.",
    "resultado": "Artigo publicado na Revista Brasileira de Ciências da Amazônia.",
@@ -191,6 +192,7 @@
    "nome": "Trilha RESEBA",
    "ano": "2026",
    "img": "proj-trilha",
+   "capa": "trilha",
    "problema": "Ensinar análise de sementes florestais em sala de aula.",
    "fiz": "Criei um jogo de tabuleiro para a web.",
    "resultado": "Jogo aberto, direto no navegador.",
@@ -209,6 +211,7 @@
    "nome": "Ficha digital de vistoria",
    "ano": "2026",
    "img": "ficha",
+   "capa": "ficha",
    "problema": "Preencher 94 itens em papel durante a vistoria é pouco prático.",
    "fiz": "Separei 37 perguntas de outorga em uma ficha que funciona sem internet.",
    "resultado": "Protótipo testado em campo, com coordenadas e fotos no mesmo registro.",
@@ -247,7 +250,7 @@
    "logo": "i-unir",
    "quando": "2017 a 2026",
    "nome": "Engenharia Florestal na UNIR",
-   "texto": "Curso concluído em 2026. Colação de grau e diploma em tramitação."
+   "texto": "Curso concluído em 2026."
   },
   {
    "logo": "*book-open",
@@ -425,6 +428,7 @@
   ],
   "Mapas e análise": [
    "QGIS",
+   "HAND Model",
    "Python",
    "Google Colab",
    "Random Forest",
@@ -807,6 +811,10 @@
   "Fotografia de campo": [
    "adobelightroom",
    "Registro de árvores, vistorias e praias do Guaporé."
+  ],
+  "HAND Model": [
+   "*droplets",
+   "Mede a altura do terreno acima do rio mais próximo. Usei para mapear risco de enchente em Ouro Preto do Oeste."
   ]
  }
 }
