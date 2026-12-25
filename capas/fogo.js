@@ -1,5 +1,5 @@
 // 60 dias de focos nos sete estados do Norte. O brilho acumula e some.
-CENA={dur:10,ini:4.98,crf:24,ordem:true,async prepara(d){this.dias=d.dias;const e=24.6,cx=-59.8,cy=-4.25;this.px=o=>W/2+(o-cx)*e+58;this.py=a=>H/2-(a-cy)*e-2;
+CENA={dur:10,ini:4.98,crf:24,ordem:true,async prepara(d){this.dias=d.dias;const e=22.4,cx=-59.8,cy=-4.25;this.px=o=>W/2+(o-cx)*e+126;this.py=a=>H/2-(a-cy)*e-22;
  const b=this.base=nova(),x=b.getContext('2d');const gr=x.createRadialGradient(W*.5,H*.45,60,W*.5,H*.5,640);gr.addColorStop(0,'#08272e');gr.addColorStop(1,C.petroleo);x.fillStyle=gr;x.fillRect(0,0,W,H);
  this.bordas=nova();const y=this.bordas.getContext('2d');for(const f of d.estados.features){const p=f.geometry.type=='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;for(const q of p)for(const[z,alvo]of[[x,1],[y,0]]){z.beginPath();q.forEach(r=>{r.forEach((c,i)=>z[i?'lineTo':'moveTo'](this.px(c[0]),this.py(c[1])));z.closePath()});if(alvo){z.fillStyle='rgba(12,117,95,.42)';z.fill('evenodd')}else{z.strokeStyle='rgba(245,240,232,.50)';z.lineWidth=1.5;z.lineJoin='round';z.stroke()}}}
  // calor em numero, pintado depois por uma rampa: brasa, laranja, amarelo, creme
@@ -15,5 +15,5 @@ CENA={dur:10,ini:4.98,crf:24,ordem:true,async prepara(d){this.dias=d.dias;const 
  const l=x.createRadialGradient(0,H,40,0,H,430);l.addColorStop(0,'rgba(4,23,28,.9)');l.addColorStop(.6,'rgba(4,23,28,.55)');l.addColorStop(1,'rgba(4,23,28,0)');x.fillStyle=l;x.fillRect(0,0,W,H);
  const dt=dia.d;legenda(x,`${+dt.slice(6)} ${this.mes[+dt.slice(4,6)-1]}`,`${nf.format(dia.f.length)} focos no dia`,1,70);
  // linha dos 60 dias
- x.fillStyle='rgba(245,240,232,.18)';rr(x,W-M-120,M+34,120,6,3);x.fill();x.fillStyle=C.lima;rr(x,W-M-120,M+34,Math.max(6,120*(i+1)/n*(1-fim)),6,3);x.fill();
- x.font=In(26);x.fillStyle=C.papel;x.textAlign='right';x.fillText('60 dias',W-M,M+20);x.textAlign='left'}};
+ x.fillStyle='rgba(245,240,232,.18)';rr(x,M,M+34,120,6,3);x.fill();x.fillStyle=C.lima;rr(x,M,M+34,Math.max(6,120*(i+1)/n*(1-fim)),6,3);x.fill();
+ x.font=In(26);x.fillStyle=C.papel;x.fillText('60 dias',M,M+20)}};
