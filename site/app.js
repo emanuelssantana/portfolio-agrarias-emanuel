@@ -72,4 +72,4 @@ pmed();pol(0);if(calmo)pano(6);addEventListener('resize',pmed);let fixo=false;ci
 // links antigos continuam funcionando
 if(location.hash==='#'+'tc'+'c'){history.replaceState(null,'','#pesquisa');document.getElementById('pesquisa')?.scrollIntoView()}
 // no celular, a barra de perfis só aparece depois dos botões do topo
-{const d=document.querySelector('.dock'),b=document.querySelector('.capa .bts');if(d&&b&&matchMedia('(max-width:700px)').matches)new IntersectionObserver(e=>d.classList.toggle('fora',e[0].isIntersecting||e[0].boundingClientRect.top>0)).observe(b)}
+{const d=document.querySelector('.dock'),b=document.querySelector('.capa .bts');if(d&&b)new IntersectionObserver(e=>d.classList.toggle('fora',e[0].isIntersecting||e[0].boundingClientRect.top>0)).observe(b)}

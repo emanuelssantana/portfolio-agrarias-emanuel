@@ -3,7 +3,7 @@
 @font-face{font-family:Inter;src:url(fontes/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 .pae{--rio:#04171c;--mata:#0c755f;--lima:#b7ff45;--areia:#ecd29b;--papel:#f5f0e8;--brasa:#c8481c;--txt:#0b2329;--m:clamp(20px,5vw,72px)}
 .pae *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:104px}
+html{scroll-behavior:smooth;scroll-padding-top:104px;scroll-padding-bottom:110px}
 .pae{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;color:var(--txt);background:var(--papel)}
 .pae h1,.pae h2,.pae h3{font-family:Montserrat,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
 .pae h2{font-size:clamp(30px,4.4vw,54px);font-weight:600;letter-spacing:-.03em;margin-bottom:.8em}
@@ -266,13 +266,13 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .pae .t-satelite .md,.pae .tx{padding-left:20px;padding-right:20px}
 .pae .cursos{grid-template-columns:1fr}
 .pae .dock{left:8px;right:8px;bottom:8px;translate:none;justify-content:space-between;gap:0}
-.pae .dock a{min-width:0;flex:1;font-size:11.5px;padding:7px 1px 5px}
+.pae .dock a{min-width:0;flex:1;font-size:12px;padding:7px 1px 5px}
 .pae .al text{font-size:30px}
 .pae .lista,.pae .linha,.pae .sk{grid-template-columns:1fr}
 .pae .lista>li:last-child{grid-column:auto}
 .pae .cb{height:300px}
 .pae .cb li{font-size:12px}
-.pae .cb b{font-size:11.5px}
+.pae .cb b{font-size:12px}
 .pae .cl{font-size:14px}
 .pae .bt,.pae .bt2{padding:0 18px}
 }
@@ -634,3 +634,4 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 @media print{.pae .dock,.pae .topo,.pae canvas,.pae .faixa{display:none}
 }
 .pae .dock.fora{opacity:0;visibility:hidden}
+.pae .t-satelite .fonte{opacity:.9}

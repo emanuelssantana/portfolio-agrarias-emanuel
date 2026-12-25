@@ -1,7 +1,7 @@
 @font-face{font-family:Montserrat;src:url(fontes/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:Inter;src:url(fontes/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{--rio:#04171c;--mata:#0c755f;--lima:#b7ff45;--areia:#ecd29b;--papel:#f5f0e8;--brasa:#c8481c;--txt:#0b2329;--m:clamp(20px,5vw,72px)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:104px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:104px;scroll-padding-bottom:110px}
 body{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;color:var(--txt);background:var(--papel)}
 h1,h2,h3{font-family:Montserrat,sans-serif;line-height:1.12;margin:0;text-wrap:balance}h2{font-size:clamp(30px,4.4vw,54px);font-weight:600;letter-spacing:-.03em;margin-bottom:.8em}h3{font-size:21px;font-weight:650;letter-spacing:-.01em}
 p{margin:0}ul,ol,dl,dd{margin:0;padding:0;list-style:none}a{color:inherit;text-underline-offset:.22em}img{display:block;max-width:100%;height:auto}
@@ -44,7 +44,7 @@ dialog{width:min(640px,92vw);max-height:80vh;border:0;border-radius:22px;padding
 @media(max-width:900px){.rio{margin-top:calc(58vw + 30px);max-width:none}}
 @media(min-width:740px) and (max-width:900px){.capa{padding-top:22px}.quem{margin-bottom:20px}.quem img{width:64px;height:64px}.intro{max-width:60ch;margin-top:16px}.rio{margin-top:calc(50vw + 44px)}.rio>p:first-child{min-height:0}}
 @media(max-width:1000px){.topo nav{display:none}.bento{grid-template-columns:1fr 1fr}.bento .tile{grid-column:span 1;grid-row:auto}.bento .t-satelite{grid-column:1/-1}.tc,.cp,.pn{grid-template-columns:1fr}.cp figure{position:relative;top:auto}.lista,.linha,.sk{grid-template-columns:1fr 1fr}.lista>li:nth-child(n){grid-column:span 1}.lista>li:last-child{grid-column:1/-1}.mt{grid-template-columns:1fr;gap:12px}.st{width:34px;justify-self:center;rotate:90deg;margin:12px 0}.num,.hab{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){body{font-size:16.5px}.bento{grid-template-columns:1fr}.bento .tile{grid-column:auto}.barras{gap:4px}.barras li:not(:nth-child(1),:nth-child(7),:nth-child(9)) b{visibility:hidden}.barras b{font-size:13px;white-space:nowrap;display:flex;justify-content:center}.barras li{font-size:12px}.t-satelite .md,.tx{padding-left:20px;padding-right:20px}.cursos{grid-template-columns:1fr}.dock{left:8px;right:8px;bottom:8px;translate:none;justify-content:space-between;gap:0}.dock a{min-width:0;flex:1;font-size:11.5px;padding:7px 1px 5px}.al text{font-size:30px}.lista,.linha,.sk{grid-template-columns:1fr}.lista>li:last-child{grid-column:auto}.cb{height:300px}.cb li{font-size:12px}.cb b{font-size:11.5px}.cl{font-size:14px}.bt,.bt2{padding:0 18px}}
+@media(max-width:600px){body{font-size:16.5px}.bento{grid-template-columns:1fr}.bento .tile{grid-column:auto}.barras{gap:4px}.barras li:not(:nth-child(1),:nth-child(7),:nth-child(9)) b{visibility:hidden}.barras b{font-size:13px;white-space:nowrap;display:flex;justify-content:center}.barras li{font-size:12px}.t-satelite .md,.tx{padding-left:20px;padding-right:20px}.cursos{grid-template-columns:1fr}.dock{left:8px;right:8px;bottom:8px;translate:none;justify-content:space-between;gap:0}.dock a{min-width:0;flex:1;font-size:12px;padding:7px 1px 5px}.al text{font-size:30px}.lista,.linha,.sk{grid-template-columns:1fr}.lista>li:last-child{grid-column:auto}.cb{height:300px}.cb li{font-size:12px}.cb b{font-size:12px}.cl{font-size:14px}.bt,.bt2{padding:0 18px}}
 /* elementos 3D */
 .d3,.tile .d3{width:auto;height:auto;max-width:100%;object-fit:contain;display:block;animation:boia 6s ease-in-out calc(var(--d,0)*-1.1s) infinite alternate}@keyframes boia{from{transform:translateY(5px)}to{transform:translateY(-7px)}}
 .t-satelite .tx{padding-right:230px}.t-satelite .sat{position:absolute;right:24px;top:20px;width:190px}.t-mapas .d3,.t-modelos .d3{height:170px;margin:4px 0 0 auto}.no .d3{height:104px;margin:2px 0 10px}.no .lgs{margin-bottom:8px}
@@ -131,3 +131,5 @@ dialog{width:min(640px,92vw);max-height:80vh;border:0;border-radius:22px;padding
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.corre{flex-wrap:wrap;width:auto}.corre ul{flex-wrap:wrap}.corre ul[aria-hidden],.faixa button{display:none}}
 @media print{.dock,.topo,canvas,.faixa{display:none}}
 .dock.fora{opacity:0;visibility:hidden}
+
+.t-satelite .fonte{opacity:.9}

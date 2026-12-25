@@ -31,7 +31,7 @@ Requisitos: Python 3 com `pillow`, `pymupdf` e `python-docx`, e Google Chrome pa
 Envie `wordpress/portfolio-agrarias-emanuel.zip` em Plugins > Adicionar > Enviar plugin. Desativar o plugin volta a página para rascunho. Depois de atualizar, limpe o cache só da página 460 em LiteSpeed Cache > Caixa de ferramentas > Limpar por > ID do post.
 
 ## Dados e licenças
-Os dados das praias vêm do painel público do TCC e não trazem localização de ninhos. As licenças de terceiros estão em `LICENCAS.md`. Textos e fotos são de Emanuel Santana.
+Os dados das praias vêm do painel público da pesquisa e não trazem localização de ninhos. As licenças de terceiros estão em `LICENCAS.md`. Textos e fotos são de Emanuel Santana.
 
 O código foi desenvolvido com assistentes de IA.
 
@@ -39,4 +39,4 @@ O código foi desenvolvido com assistentes de IA.
 Edite `estilo.src.css`. O `gerar.py` cria `site/estilo.css` com tudo restrito a `.pae`, para não afetar o cabeçalho da agência.
 
 ## Fotos
-`preparar_retratos.py` e `preparar_paisagens.py` recortam, reduzem e removem todos os metadados, inclusive GPS.
+`preparar_fotos.py` recorta, reduz e remove todos os metadados, inclusive GPS, sem mudar a cor. Não use `preparar_retratos.py`, `preparar_paisagens.py` nem `preparar_carrossel.py`: são antigos e deixam a pele opaca.
